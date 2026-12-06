@@ -1,0 +1,140 @@
+# Fuentes 2015
+
+## Origen e inventario
+
+Carpeta canónica en OneDrive:
+`Facultad/Materias Homogeneas/Algebra y Geometria Analitica` (mapeo pendiente en
+el repo de control: se identificó por el contenido). El inventario completo de
+la carpeta (54 archivos, 54 SHA-256 distintos, sin software ni comprimidos) está
+en [inventario-de-fuentes](../common/inventario-de-fuentes.md). Las copias de
+trabajo se verificaron por SHA-256 con `.github/transcription/preflight.py`; los
+originales no se modificaron. Ningún original está en una carpeta de año: el año
+de esta carpeta es el que declara cada documento. La fecha de los archivos en
+OneDrive (2016-05-13 para casi todos) es la de la copia, no una fecha impresa.
+
+Este año reúne cinco originales del lote AGA-a (programa de la cátedra, ranking
+de estudiantes y modelo de examen). El año sale del texto: la planificación dice
+«Ciclo Lectivo: 2015»; el cronograma, «CRONOGRAMA DE CLASES 2015»; el ranking,
+«Actualizado al 04/03/2015» (la planilla se creó ese día, según sus metadatos);
+y las dos fotos de `Fotos Modelos` llevan la fecha 2015-09-28 en el nombre y
+fotografían el «Tercer examen parcial», que el cronograma 2015 ubica del
+22/09/15 al 28/09/15 (Unidad 5).
+
+| Original | SHA-256 | Extensión | Destino |
+| -- | -- | -- | -- |
+| `PLANIFICACIÓN ÁLGEBRA Y G.A..docx` | `73a235e9ada1e2650a595e4a1f47e321b51429810530192170c7fe09b1983c02` | 52267 bytes, 15 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2015/teoria/planificacion-de-la-catedra.md) |
+| `CRONOG ALG Y GEO 15 PARA CAMPUS v.pdf` | `0dde1acb0bd6323766776337990f53aa159e19e79e5025b954150fe1c35a765f` | 178685 bytes, 2 páginas | [cronograma de clases](../../notes/2015/teoria/cronograma-de-clases.md) |
+| `Ranking Álgebra y Geometría Analítica.xlsx` | `c21a10d7efe490c651ef8c7f02d61ef1462b2a0cf36534398c969aa44ef4efb4` | 13263 bytes, 2 hojas (Temas, Mesas) | [ranking de temas y mesas](../../notes/2015/teoria/ranking-de-temas-y-mesas-2015-03-04.md) |
+| `Fotos Modelos/IMG-20150928-WA0015.jpg` | `4657c98b0665bf9467539cede2686de6483868686c8ec614c269c55a60a217b6` | 122605 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) |
+| `Fotos Modelos/IMG-20150928-WA0019.jpg` | `afd3a9f2725973aa5594dc1f75b19ed7cf25f734f911a24c6d1260200f503ffb` | 122636 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) (misma hoja) |
+
+Autoría: ningún original imprime un autor. La planificación nombra al director
+del área y al equipo docente (con sus horarios) y esos nombres se publican como
+constan; el cronograma no nombra a nadie; el ranking es una planilla de
+estudiantes («las que tengo anotadas») sin autor ni editor en los metadatos; las
+fotos son de una hoja impresa de la cátedra. Los metadatos del DOCX y del PDF
+traen nombres de usuario y el nombre de un sitio web en el campo de autor; no se
+publican. Fechas de los metadatos: DOCX creado el 2015-03-09 y modificado el
+2015-06-01; PDF creado el 2015-04-19 (Word 2007); XLSX creado el 2015-03-04. Las
+fotos no se publican.
+
+## Planificación de la cátedra 2015
+
+### Herramientas
+
+- Las mismas que la planificación 2014 (Pandoc 3.14 a GFM, script propio para
+  las tablas HTML y el subrayado, LibreOffice 26.8.0.0.alpha0 para el render de
+  las 15 páginas, rectángulos de «Anual» y cuatrimestres leídos en el XML).
+
+### Comprobaciones
+
+- Comparación palabra por palabra, en orden, de la nota con el texto del
+  `document.xml` (3343 palabras del original frente a 3365 de la nota): las
+  únicas diferencias son los títulos y rótulos que agregó la nota («Datos
+  generales», «[en blanco en el original]», ☒ y ☐), los dos puntos de los
+  rótulos de sección y un espacio tras «T de Inf.».
+- Sin cambios con control de cambios, texto oculto, comentarios, notas al pie,
+  hipervínculos, ecuaciones ni imágenes. Revisadas las 15 páginas del render
+  (hojas de contacto a 60 dpi, para el orden y la estructura; el texto se
+  verificó con la comparación anterior), incluidos los cuadros de «Anual» y de
+  los docentes, el cuadro «REGULAR / INFORMÁTICA» armado con tabuladores y el
+  bloque «Confección de exámenes parciales y finales».
+- Diferencias con la planificación 2014 (comparadas texto a texto): el ciclo
+  (2015), el recuadro de Marcela Vera (ya no figura en 2015) y el horario de
+  Elbio Mattei («a 17:» en lugar de «a 17:30»); las condiciones de
+  regularización (4 parciales, 3 aprobados) y de promoción directa (4 parciales,
+  recuperación solo en la segunda instancia); la aprobación del final regular
+  («o más (4)») y de promoción («o más»); la evaluación («Tres exámenes
+  parciales» en lugar de «Cuatro»); la nómina de auxiliares (Montenegro por
+  Vera) y el bloque final «Confección de exámenes parciales y finales», que solo
+  está en 2015.
+
+### Pérdidas y pendientes
+
+- Ninguna pérdida de texto.
+
+## Cronograma de clases 2015
+
+### Herramientas
+
+- Texto: `pdftotext -raw` y `-layout` (Poppler 26.12.0) como base; tabla GFM
+  escrita a mano con `<br>` para las celdas de varios renglones. Render:
+  `pdftoppm` a 80 dpi de las 2 páginas.
+
+### Comprobaciones
+
+- Comparación palabra por palabra con `pdftotext -raw` (401 palabras frente a
+  402 de la nota): las diferencias son el título «Cronograma» de la sección y el
+  orden de las fechas de la fila partida entre páginas del «Segundo
+  Recuperatorio» (el PDF extrae «14/12/15 al 16/12/15» en medio del texto).
+- Revisadas las 2 páginas renderizadas: los colores de filas (verde: parciales;
+  rojo: recuperatorios; violeta: integradores) se mencionan en la nota y no se
+  reproducen.
+
+### Pérdidas y pendientes
+
+- Ninguna.
+
+## Ranking de temas y mesas
+
+### Herramientas
+
+- openpyxl 3.1.5: lectura de cada celda con su fórmula y su valor guardado
+  (`data_only`), celdas combinadas, comentarios y filas, columnas u hojas
+  ocultas (no hay). MarkItDown para la primera vista de las hojas.
+
+### Comprobaciones
+
+- Los 21 porcentajes de «Temas» se recalcularon con las fórmulas
+  (`=C3/SUM($C$3:$C$6)`, etc.), que dividen dentro de cuatro grupos de filas
+  contiguas (3–6, 7–12, 13–17 y 18–23); coinciden con los valores guardados y se
+  transcribieron con el formato `0.0%` de la planilla.
+- Las 28 mesas de la hoja «Mesas» (6 de 2013, 20 de 2014 y 2 de 2015) se
+  reconstruyeron desde las celdas combinadas (año y mesa a lo largo de dos
+  filas, un tema por fila) y se comprobó por programa que cada fila de las tres
+  tablas de la nota coincide con la planilla.
+
+### Pérdidas y pendientes
+
+- La planilla no define «Cantidad», «T.F.T.L.» ni «¿?»: se conservan como
+  figuran.
+
+## Tercer examen parcial 2015 (fotos)
+
+### Herramientas
+
+- Lectura de la foto completa y de recortes ampliados (Pillow 13.0.0), hecha por
+  un modelo con visión; sin revisión humana. Las dos fotos se compararon píxel a
+  píxel: la diferencia media es 0,015 y la máxima 1 de 255, es decir, son la
+  misma imagen recomprimida; se transcribió una sola vez.
+
+### Comprobaciones
+
+- Cada fórmula de los ejercicios 1 y 3 se comparó con el recorte ampliado. Cinco
+  ejercicios; sin figuras. La hoja no tiene datos personales (los campos
+  «Apellido y Nombre» y «Calificación» están en blanco). Las fotos no se
+  publican.
+
+### Pérdidas y pendientes
+
+- Ninguna ilegible.
