@@ -31,13 +31,13 @@ Word.
 | `Planificacion_Alg_y_G_A_2014_2_1_.docx` | 40733 | `e157ef44962dbd869291565ce4c12becd1ed0276b95e4758d3d61fc24daf5645` | DOCX, 13 pp. según Word, 13 según LibreOffice | AGA-a | transcrito: [planificación 2014](../../notes/2014/teoria/planificacion-de-la-catedra.md) |
 | `PLANIFICACIÓN ÁLGEBRA Y G.A..docx` | 52267 | `73a235e9ada1e2650a595e4a1f47e321b51429810530192170c7fe09b1983c02` | DOCX, 15 pp. según Word, 15 según LibreOffice | AGA-a | transcrito: [planificación 2015](../../notes/2015/teoria/planificacion-de-la-catedra.md) |
 | `Ranking Álgebra y Geometría Analítica.xlsx` | 13263 | `c21a10d7efe490c651ef8c7f02d61ef1462b2a0cf36534398c969aa44ef4efb4` | XLSX, 2 hojas (Temas, Mesas) | AGA-a | transcrito: [ranking](../../notes/2015/teoria/ranking-de-temas-y-mesas-2015-03-04.md) |
-| `1-Mat-Hoja1,2,3.rtf` | 517128 | `c4f371cfaf11bcc83c63390906f9de4b121c0e57f50a5c2f433e35f9d5f4bd5b` | RTF, 4 pp. según LibreOffice | AGA-b | pendiente |
-| `2-Mat_hoja_3_4_5_6.rtf` | 194160 | `a0ee34078b38c3da328c10b55f55ff8d96da68306aac475ebfeedfd315c22041` | RTF, 3 pp. según LibreOffice | AGA-b | pendiente |
-| `2-matriz hoja 3,4,5.rtf` | 275355 | `59c4a3096fe48c7258e930d43ef28e2e7412a6bb287f0709bdf2febd536743b6` | RTF, 4 pp. según LibreOffice | AGA-b | pendiente |
-| `4-Ecuac hoja 7-8.rtf` | 163077 | `4d13c1ba613fe882e2bde2fcd8295a1c1e10a281787c67cb2383fd6bb6c842f4` | RTF, 3 pp. según LibreOffice | AGA-b | pendiente |
-| `4-Sist_Ecuacion_Hoja_1_2_3_.doc` | 188416 | `822e25638eb22dde50c5e20b0beb79019ee48c5c99cf2ad88ecd5c154aaea2ce` | DOC, 3 pp. según LibreOffice | AGA-b | pendiente |
-| `5-Sist-ec hoja 9,10,11.rtf` | 207673 | `970e9d70cd47e450fd338e9f44925801bcc851cd7e52c9582fc21c8896443367` | RTF, 4 pp. según LibreOffice | AGA-b | pendiente |
-| `7-vect hoja 14,15.rtf` | 95538 | `6593cda6d8942ba4dc8f564f969b50087aa080d94fdc592b890ebe205ed3b619` | RTF, 2 pp. según LibreOffice | AGA-b | pendiente |
+| `1-Mat-Hoja1,2,3.rtf` | 517128 | `c4f371cfaf11bcc83c63390906f9de4b121c0e57f50a5c2f433e35f9d5f4bd5b` | RTF, 4 pp. según LibreOffice | AGA-b | transcrito: [matrices y determinantes](../../notes/2013/practica/matrices-y-determinantes-con-mathcad.md) |
+| `2-Mat_hoja_3_4_5_6.rtf` | 194160 | `a0ee34078b38c3da328c10b55f55ff8d96da68306aac475ebfeedfd315c22041` | RTF, 3 pp. según LibreOffice | AGA-b | transcrito: [submatrices, determinante y rango](../../notes/2013/practica/submatrices-determinante-y-rango-con-mathcad.md) |
+| `2-matriz hoja 3,4,5.rtf` | 275355 | `59c4a3096fe48c7258e930d43ef28e2e7412a6bb287f0709bdf2febd536743b6` | RTF, 4 pp. según LibreOffice | AGA-b | transcrito: [generación de matrices y rango](../../notes/2007/practica/generacion-de-matrices-y-rango-con-mathcad.md) |
+| `4-Ecuac hoja 7-8.rtf` | 163077 | `4d13c1ba613fe882e2bde2fcd8295a1c1e10a281787c67cb2383fd6bb6c842f4` | RTF, 3 pp. según LibreOffice | AGA-b | transcrito: [ecuaciones](../../notes/2005/practica/ecuaciones-con-mathcad.md) |
+| `4-Sist_Ecuacion_Hoja_1_2_3_.doc` | 188416 | `822e25638eb22dde50c5e20b0beb79019ee48c5c99cf2ad88ecd5c154aaea2ce` | DOC, 3 pp. según LibreOffice | AGA-b | transcrito: [sistemas de ecuaciones](../../notes/2013/practica/sistemas-de-ecuaciones-con-mathcad.md) |
+| `5-Sist-ec hoja 9,10,11.rtf` | 207673 | `970e9d70cd47e450fd338e9f44925801bcc851cd7e52c9582fc21c8896443367` | RTF, 4 pp. según LibreOffice | AGA-b | transcrito: [sistemas de ecuaciones](../../notes/2005/practica/sistemas-de-ecuaciones-con-mathcad.md) |
+| `7-vect hoja 14,15.rtf` | 95538 | `6593cda6d8942ba4dc8f564f969b50087aa080d94fdc592b890ebe205ed3b619` | RTF, 2 pp. según LibreOffice | AGA-b | transcrito: [vectores](../../notes/2005/practica/vectores-con-mathcad.md) |
 | `U 1 - Vectores .pdf` | 697158 | `471b8459779bf2bc22ced08449978e4929a2e4e3ea2b555922e3ad9987f8a197` | PDF, 16 pp. | AGA-c | pendiente |
 | `VECTORES_1_.pptx` | 374309 | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | PPTX, 23 diapositivas | AGA-c | pendiente |
 | `VECTORES_2_.pptx` | 254451 | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | PPTX, 18 diapositivas | AGA-c | pendiente |
