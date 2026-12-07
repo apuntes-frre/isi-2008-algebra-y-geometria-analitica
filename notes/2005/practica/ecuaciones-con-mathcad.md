@@ -132,8 +132,8 @@ w := 1
 4z^{2} + 3z - 5w = 10
 \qquad
 \mathrm{Find}(z,w) = \begin{pmatrix}
-1.521 \\
-0.763
+1.521
+\\ 0.763
 \end{pmatrix}
 ```
 
@@ -159,8 +159,8 @@ a^{3} + 5 = 9 \cdot b^{2}
 
 ```math
 \mathrm{Find}(a,b) = \begin{pmatrix}
-2.106 \\
--1.262
+2.106
+\\ -1.262
 \end{pmatrix}
 ```
 

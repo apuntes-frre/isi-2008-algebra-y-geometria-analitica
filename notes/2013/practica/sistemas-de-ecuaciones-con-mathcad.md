@@ -26,9 +26,9 @@ Resolvemos el siguiente Sistema:
 
 ```math
 \begin{cases}
-x + y + z = 3 \\
--y + 6z = 2 \\
-x + 3y - z = -1
+x + y + z = 3
+\\ -y + 6z = 2
+\\ x + 3y - z = -1
 \end{cases}
 ```
 
@@ -36,15 +36,15 @@ x + 3y - z = -1
 
 ```math
 B := \begin{pmatrix}
-1 & 1 & 1 \\
-0 & -1 & 6 \\
-1 & 3 & -1
+1 & 1 & 1
+\\ 0 & -1 & 6
+\\ 1 & 3 & -1
 \end{pmatrix}
 \quad \text{Matriz coeficientes} \qquad
 B1 := \begin{pmatrix}
-1 & 1 & 1 & 3 \\
-0 & -1 & 6 & 2 \\
-1 & 3 & -1 & -1
+1 & 1 & 1 & 3
+\\ 0 & -1 & 6 & 2
+\\ 1 & 3 & -1 & -1
 \end{pmatrix}
 \quad \text{Matriz ampliada}
 ```
@@ -66,17 +66,17 @@ otra Forma
 
 ```math
 v := \begin{pmatrix}
-x + y + z = 3 \\
--y + 6z = 2 \\
-x + 3y - z = -1
+x + y + z = 3
+\\ -y + 6z = 2
+\\ x + 3y - z = -1
 \end{pmatrix}
 \left| \;
 \begin{array}{l}
-\mathrm{resolver} \\
-\begin{pmatrix}
-x \\
-y \\
-z
+\mathrm{resolver}
+\\ \begin{pmatrix}
+x
+\\ y
+\\ z
 \end{pmatrix}
 \end{array}
 \right.
@@ -88,15 +88,15 @@ z
 
 ```math
 v := \begin{pmatrix}
-x + y + z = 3 \\
--y + 6z = 2 \\
-x + 3y - z = -1
+x + y + z = 3
+\\ -y + 6z = 2
+\\ x + 3y - z = -1
 \end{pmatrix}
 \mathrm{resolver},
 \begin{pmatrix}
-x \\
-y \\
-z
+x
+\\ y
+\\ z
 \end{pmatrix}
 \rightarrow
 \begin{pmatrix}
@@ -115,10 +115,10 @@ $`5 - 2 \cdot 3 = -1`$   Verifican
 
 ```math
 \begin{cases}
--x + 3y + z + 6w = -5 \\
-9x - y + 5z + 12w = -1 \\
-3x - 2y - 4z + 3w = -2 \\
--x + 12y - 6z + 9z = -10
+-x + 3y + z + 6w = -5
+\\ 9x - y + 5z + 12w = -1
+\\ 3x - 2y - 4z + 3w = -2
+\\ -x + 12y - 6z + 9z = -10
 \end{cases}
 ```
 
@@ -127,17 +127,17 @@ creamos la matriz de los coeficientes A y la matris ampliada A1
 
 ```math
 A := \begin{pmatrix}
--1 & 3 & 1 & 6 \\
-9 & -1 & 5 & 12 \\
-3 & -2 & -4 & 3 \\
--1 & 12 & -6 & 9
+-1 & 3 & 1 & 6
+\\ 9 & -1 & 5 & 12
+\\ 3 & -2 & -4 & 3
+\\ -1 & 12 & -6 & 9
 \end{pmatrix}
 \qquad
 A1 := \begin{pmatrix}
--1 & 3 & 1 & 6 & -5 \\
-9 & -1 & 5 & 12 & -1 \\
-3 & -2 & -4 & 3 & -2 \\
--1 & 12 & -6 & 9 & 10
+-1 & 3 & 1 & 6 & -5
+\\ 9 & -1 & 5 & 12 & -1
+\\ 3 & -2 & -4 & 3 & -2
+\\ -1 & 12 & -6 & 9 & 10
 \end{pmatrix}
 ```
 
@@ -159,19 +159,19 @@ Rango A= Rango A´=Nº incog **S.C.D Sol única**
 
 ```math
 u := \begin{pmatrix}
--x + 3y + z + 6w = -5 \\
-9x - y + 5z + 12w = -1 \\
-3x - 2y - 4z + 3w = -2 \\
--x + 12y - 6z + 9w = 10
+-x + 3y + z + 6w = -5
+\\ 9x - y + 5z + 12w = -1
+\\ 3x - 2y - 4z + 3w = -2
+\\ -x + 12y - 6z + 9w = 10
 \end{pmatrix}
 \left| \;
 \begin{array}{l}
-\mathrm{solve} \\
-\begin{pmatrix}
-x \\
-y \\
-z \\
-w
+\mathrm{solve}
+\\ \begin{pmatrix}
+x
+\\ y
+\\ z
+\\ w
 \end{pmatrix}
 \end{array}
 \right.
@@ -205,10 +205,10 @@ Verificamos:
 
 ```math
 AX := \begin{pmatrix}
--5 & 3 & 1 & 6 \\
--1 & -1 & 5 & 12 \\
--2 & -2 & -4 & 3 \\
-10 & 12 & -6 & 9
+-5 & 3 & 1 & 6
+\\ -1 & -1 & 5 & 12
+\\ -2 & -2 & -4 & 3
+\\ 10 & 12 & -6 & 9
 \end{pmatrix}
 \qquad
 |AX| = -7.56 \times 10^{3}
@@ -216,10 +216,10 @@ AX := \begin{pmatrix}
 
 ```math
 AY := \begin{pmatrix}
--1 & -5 & 1 & 6 \\
-9 & -1 & 5 & 12 \\
-3 & -2 & -4 & 3 \\
--1 & 10 & -6 & 9
+-1 & -5 & 1 & 6
+\\ 9 & -1 & 5 & 12
+\\ 3 & -2 & -4 & 3
+\\ -1 & 10 & -6 & 9
 \end{pmatrix}
 \qquad
 |AY| = -7.344 \times 10^{3}
@@ -227,10 +227,10 @@ AY := \begin{pmatrix}
 
 ```math
 AZ := \begin{pmatrix}
--1 & 3 & -5 & 6 \\
-9 & -1 & -1 & 12 \\
-3 & -2 & -2 & 3 \\
--1 & 12 & 10 & 9
+-1 & 3 & -5 & 6
+\\ 9 & -1 & -1 & 12
+\\ 3 & -2 & -2 & 3
+\\ -1 & 12 & 10 & 9
 \end{pmatrix}
 \qquad
 |AZ| = 216
@@ -238,10 +238,10 @@ AZ := \begin{pmatrix}
 
 ```math
 AW := \begin{pmatrix}
--1 & 3 & 1 & -5 \\
-9 & -1 & 5 & -1 \\
-3 & -2 & -4 & -2 \\
--1 & 12 & -6 & 10
+-1 & 3 & 1 & -5
+\\ 9 & -1 & 5 & -1
+\\ 3 & -2 & -4 & -2
+\\ -1 & 12 & -6 & 10
 \end{pmatrix}
 \qquad
 |AW| = 5.256 \times 10^{3}
@@ -289,10 +289,10 @@ progama MatCad como ya vimos la realiza con la sentencia **rref(matriz)**
 
 ```math
 \mathrm{rref}(A1) = \begin{pmatrix}
-1 & 0 & 0 & 0 & 2.188 \\
-0 & 1 & 0 & 0 & 2.125 \\
-0 & 0 & 1 & 0 & -0.063 \\
-0 & 0 & 0 & 1 & -1.521
+1 & 0 & 0 & 0 & 2.188
+\\ 0 & 1 & 0 & 0 & 2.125
+\\ 0 & 0 & 1 & 0 & -0.063
+\\ 0 & 0 & 0 & 1 & -1.521
 \end{pmatrix}
 ```
 
@@ -309,26 +309,26 @@ definimos manera recomendada para una resolución rápida
 
 ```math
 A = \begin{pmatrix}
--1 & 3 & 1 & 6 \\
-9 & -1 & 5 & 12 \\
-3 & -2 & -4 & 3 \\
--1 & 12 & -6 & 9
+-1 & 3 & 1 & 6
+\\ 9 & -1 & 5 & 12
+\\ 3 & -2 & -4 & 3
+\\ -1 & 12 & -6 & 9
 \end{pmatrix}
 \qquad
 I := \begin{pmatrix}
--5 \\
--1 \\
--2 \\
-10
+-5
+\\ -1
+\\ -2
+\\ 10
 \end{pmatrix}
 ```
 
 ```math
 \mathrm{lsolve}(A,I) = \begin{pmatrix}
-2.188 \\
-2.125 \\
--0.063 \\
--1.521
+2.188
+\\ 2.125
+\\ -0.063
+\\ -1.521
 \end{pmatrix}
 \qquad
 \mathrm{soln} := \mathrm{lsolve}(A,I)
@@ -338,10 +338,10 @@ Verificación
 
 ```math
 A \cdot \mathrm{soln} = \begin{pmatrix}
--5 \\
--1 \\
--2 \\
-10
+-5
+\\ -1
+\\ -2
+\\ 10
 \end{pmatrix}
 ```
 

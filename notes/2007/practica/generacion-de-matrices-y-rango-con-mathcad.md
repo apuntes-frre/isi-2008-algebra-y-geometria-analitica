@@ -32,8 +32,8 @@ y el signo =
 
 ```math
 A = \begin{pmatrix}
-1 & -2 \\
-22 & -5
+1 & -2
+\\ 22 & -5
 \end{pmatrix}
 ```
 
@@ -54,12 +54,12 @@ B_{a,b} := a \cdot (b - 1)
 
 ```math
 B = \begin{pmatrix}
-0 & 0 & 0 & 0 & 0 & 0 & 0 \\
-0 & 0 & 1 & 2 & 3 & 4 & 5 \\
-0 & 0 & 2 & 4 & 6 & 8 & 10 \\
-0 & 0 & 3 & 6 & 9 & 12 & 15 \\
-0 & 0 & 4 & 8 & 12 & 16 & 20 \\
-0 & 0 & 5 & 10 & 15 & 20 & 25
+0 & 0 & 0 & 0 & 0 & 0 & 0
+\\ 0 & 0 & 1 & 2 & 3 & 4 & 5
+\\ 0 & 0 & 2 & 4 & 6 & 8 & 10
+\\ 0 & 0 & 3 & 6 & 9 & 12 & 15
+\\ 0 & 0 & 4 & 8 & 12 & 16 & 20
+\\ 0 & 0 & 5 & 10 & 15 & 20 & 25
 \end{pmatrix}
 ```
 
@@ -78,11 +78,11 @@ f(i,j) := 2 \cdot i - j
 
 ```math
 \mathrm{matrix}(5,7,f) = \begin{pmatrix}
-0 & -1 & -2 & -3 & -4 & -5 & -6 \\
-2 & 1 & 0 & -1 & -2 & -3 & -4 \\
-4 & 3 & 2 & 1 & 0 & -1 & -2 \\
-6 & 5 & 4 & 3 & 2 & 1 & 0 \\
-8 & 7 & 6 & 5 & 4 & 3 & 2
+0 & -1 & -2 & -3 & -4 & -5 & -6
+\\ 2 & 1 & 0 & -1 & -2 & -3 & -4
+\\ 4 & 3 & 2 & 1 & 0 & -1 & -2
+\\ 6 & 5 & 4 & 3 & 2 & 1 & 0
+\\ 8 & 7 & 6 & 5 & 4 & 3 & 2
 \end{pmatrix}
 ```
 
@@ -92,15 +92,15 @@ varía **a** (Nº de filas) y entre cuales **b** (Nº de columnas. Por ejemplo u
 
 ```math
 \mathrm{submatrix}(B,3,5,2,4) = \begin{pmatrix}
-3 & 6 & 9 \\
-4 & 8 & 12 \\
-5 & 10 & 15
+3 & 6 & 9
+\\ 4 & 8 & 12
+\\ 5 & 10 & 15
 \end{pmatrix}
 \qquad
 \mathrm{submatrix}(B,0,2,4,6) = \begin{pmatrix}
-0 & 0 & 0 \\
-3 & 4 & 5 \\
-6 & 8 & 10
+0 & 0 & 0
+\\ 3 & 4 & 5
+\\ 6 & 8 & 10
 \end{pmatrix}
 ```
 
@@ -112,23 +112,23 @@ varía **a** (Nº de filas) y entre cuales **b** (Nº de columnas. Por ejemplo u
 
 ```math
 C := \begin{pmatrix}
-2 & -5 \\
-10 & 0 \\
--6 & 7
+2 & -5
+\\ 10 & 0
+\\ -6 & 7
 \end{pmatrix}
 \qquad
 E := \begin{pmatrix}
-4 & -8 & 9 \\
-0 & 7 & -3 \\
-1 & 5 & -11
+4 & -8 & 9
+\\ 0 & 7 & -3
+\\ 1 & 5 & -11
 \end{pmatrix}
 ```
 
 ```math
 D := \mathrm{augment}(C,E) = \begin{pmatrix}
-2 & -5 & 4 & -8 & 9 \\
-10 & 0 & 0 & 7 & -3 \\
--6 & 7 & 1 & 5 & -11
+2 & -5 & 4 & -8 & 9
+\\ 10 & 0 & 0 & 7 & -3
+\\ -6 & 7 & 1 & 5 & -11
 \end{pmatrix}
 ```
 
@@ -136,11 +136,11 @@ se unen dos matrices y las llamo D
 
 ```math
 \mathrm{stack}\left(C^{T},E\right) = \begin{pmatrix}
-2 & 10 & -6 \\
--5 & 0 & 7 \\
-4 & -8 & 9 \\
-0 & 7 & -3 \\
-1 & 5 & -11
+2 & 10 & -6
+\\ -5 & 0 & 7
+\\ 4 & -8 & 9
+\\ 0 & 7 & -3
+\\ 1 & 5 & -11
 \end{pmatrix}
 ```
 
@@ -152,11 +152,11 @@ Creamos con la sentencia **identity** se indica el Nº de filas y columnas
 
 ```math
 \mathrm{identity}(5) = \begin{pmatrix}
-1 & 0 & 0 & 0 & 0 \\
-0 & 1 & 0 & 0 & 0 \\
-0 & 0 & 1 & 0 & 0 \\
-0 & 0 & 0 & 1 & 0 \\
-0 & 0 & 0 & 0 & 1
+1 & 0 & 0 & 0 & 0
+\\ 0 & 1 & 0 & 0 & 0
+\\ 0 & 0 & 1 & 0 & 0
+\\ 0 & 0 & 0 & 1 & 0
+\\ 0 & 0 & 0 & 0 & 1
 \end{pmatrix}
 ```
 
@@ -167,19 +167,19 @@ Creamos con la sentencia **identity** se indica el Nº de filas y columnas
 
 ```math
 V := \begin{pmatrix}
-2 \\
--4 \\
-6 \\
--5 \\
-0
+2
+\\ -4
+\\ 6
+\\ -5
+\\ 0
 \end{pmatrix}
 \qquad
 \mathrm{diag}(V) = \begin{pmatrix}
-2 & 0 & 0 & 0 & 0 \\
-0 & -4 & 0 & 0 & 0 \\
-0 & 0 & 6 & 0 & 0 \\
-0 & 0 & 0 & -5 & 0 \\
-0 & 0 & 0 & 0 & 0
+2 & 0 & 0 & 0 & 0
+\\ 0 & -4 & 0 & 0 & 0
+\\ 0 & 0 & 6 & 0 & 0
+\\ 0 & 0 & 0 & -5 & 0
+\\ 0 & 0 & 0 & 0 & 0
 \end{pmatrix}
 ```
 
@@ -191,15 +191,15 @@ Sistema Equivalente. Lo aplicamos en las matrices D y E ya están definidas
 
 ```math
 \mathrm{rref}(D) = \begin{pmatrix}
-1 & 0 & 0 & 0.7 & -0.3 \\
-0 & 1 & 0 & 1.4 & -1.842 \\
-0 & 0 & 1 & -0.6 & 0.097
+1 & 0 & 0 & 0.7 & -0.3
+\\ 0 & 1 & 0 & 1.4 & -1.842
+\\ 0 & 0 & 1 & -0.6 & 0.097
 \end{pmatrix}
 \qquad
 \mathrm{rref}(E) = \begin{pmatrix}
-1 & 0 & 0 \\
-0 & 1 & 0 \\
-0 & 0 & 1
+1 & 0 & 0
+\\ 0 & 1 & 0
+\\ 0 & 0 & 1
 \end{pmatrix}
 ```
 
@@ -279,10 +279,10 @@ F := \mathrm{submatrix}(G,3,6,5,8)
 
 ```math
 F = \begin{pmatrix}
-12 & 15 & 18 & 21 \\
-16 & 20 & 24 & 28 \\
-20 & 25 & 30 & 35 \\
-24 & 30 & 36 & 42
+12 & 15 & 18 & 21
+\\ 16 & 20 & 24 & 28
+\\ 20 & 25 & 30 & 35
+\\ 24 & 30 & 36 & 42
 \end{pmatrix}
 \qquad
 |F| = 0
@@ -298,9 +298,9 @@ H := \mathrm{submatrix}(G,9,11,12,14)
 
 ```math
 H = \begin{pmatrix}
-99 & 108 & 117 \\
-110 & 120 & 130 \\
-121 & 132 & 143
+99 & 108 & 117
+\\ 110 & 120 & 130
+\\ 121 & 132 & 143
 \end{pmatrix}
 ```
 
@@ -319,8 +319,8 @@ M := \mathrm{submatrix}(G,7,8,2,3)
 
 ```math
 M = \begin{pmatrix}
-7 & 14 \\
-8 & 16
+7 & 14
+\\ 8 & 16
 \end{pmatrix}
 \qquad
 |M| = 0
@@ -336,8 +336,8 @@ N := \mathrm{submatrix}(G,14,15,3,4)
 
 ```math
 N = \begin{pmatrix}
-28 & 42 \\
-30 & 45
+28 & 42
+\\ 30 & 45
 \end{pmatrix}
 \qquad
 |N| = 0

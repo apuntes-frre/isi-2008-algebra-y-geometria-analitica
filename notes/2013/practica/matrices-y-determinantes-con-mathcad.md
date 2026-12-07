@@ -23,9 +23,9 @@ nuestra matriz.
 
 ```math
 \begin{pmatrix}
-\blacksquare & \blacksquare & \blacksquare \\
-\blacksquare & \blacksquare & \blacksquare \\
 \blacksquare & \blacksquare & \blacksquare
+\\ \blacksquare & \blacksquare & \blacksquare
+\\ \blacksquare & \blacksquare & \blacksquare
 \end{pmatrix}
 ```
 
@@ -41,15 +41,15 @@ o flechas, ingresamos A y B:
 
 ```math
 A := \begin{pmatrix}
--1 & 2 & -6 \\
-4 & 0 & 11 \\
-12 & -9 & 16
+-1 & 2 & -6
+\\ 4 & 0 & 11
+\\ 12 & -9 & 16
 \end{pmatrix}
 \qquad
 B := \begin{pmatrix}
--11 & 10 & 1 \\
-0 & -5 & 15 \\
--7 & 8 & 3
+-11 & 10 & 1
+\\ 0 & -5 & 15
+\\ -7 & 8 & 3
 \end{pmatrix}
 ```
 
@@ -60,9 +60,9 @@ definidas anteriormente:
 
 ```math
 A \cdot B = \begin{pmatrix}
-53 & -68 & 11 \\
--121 & 128 & 37 \\
--244 & 293 & -75
+53 & -68 & 11
+\\ -121 & 128 & 37
+\\ -244 & 293 & -75
 \end{pmatrix}
 ```
 
@@ -73,29 +73,29 @@ ingresamos el nombre de la matriz luego vamos a la paleta
 
 ```math
 A^{T} = \begin{pmatrix}
--1 & 4 & 12 \\
-2 & 0 & -9 \\
--6 & 11 & 16
+-1 & 4 & 12
+\\ 2 & 0 & -9
+\\ -6 & 11 & 16
 \end{pmatrix}
 \qquad
 B^{T} = \begin{pmatrix}
--11 & 0 & -7 \\
-10 & -5 & 8 \\
-1 & 15 & 3
+-11 & 0 & -7
+\\ 10 & -5 & 8
+\\ 1 & 15 & 3
 \end{pmatrix}
 ```
 
 ```math
 (A \cdot B)^{T} = \begin{pmatrix}
-53 & -121 & -244 \\
--68 & 128 & 293 \\
-11 & 37 & -75
+53 & -121 & -244
+\\ -68 & 128 & 293
+\\ 11 & 37 & -75
 \end{pmatrix}
 \qquad
 B^{T} \cdot A^{T} = \begin{pmatrix}
-53 & -121 & -244 \\
--68 & 128 & 293 \\
-11 & 37 & -75
+53 & -121 & -244
+\\ -68 & 128 & 293
+\\ 11 & 37 & -75
 \end{pmatrix}
 ```
 
@@ -108,9 +108,9 @@ de la Matriz y clikeamos ese símbolo y el exponente
 
 ```math
 A^{4} = \begin{pmatrix}
-833 & 152 & 6.408 \times 10^{3} \\
-2.176 \times 10^{3} & -3.303 \times 10^{3} & -9.616 \times 10^{3} \\
--1.219 \times 10^{4} & 8.208 \times 10^{3} & -2.081 \times 10^{4}
+833 & 152 & 6.408 \times 10^{3}
+\\ 2.176 \times 10^{3} & -3.303 \times 10^{3} & -9.616 \times 10^{3}
+\\ -1.219 \times 10^{4} & 8.208 \times 10^{3} & -2.081 \times 10^{4}
 \end{pmatrix}
 ```
 
@@ -123,9 +123,9 @@ Sea la Matriz
 
 ```math
 A := \begin{pmatrix}
--1 & 2 & -5 \\
-20 & -8 & 13 \\
-0 & 4 & -7
+-1 & 2 & -5
+\\ 20 & -8 & 13
+\\ 0 & 4 & -7
 \end{pmatrix}
 ```
 
@@ -133,9 +133,9 @@ Mediante la paleta definimos:
 
 ```math
 A^{-1} = \begin{pmatrix}
--0.03 & 0.05 & 0.11 \\
--1.13 & -0.06 & 0.7 \\
--0.65 & -0.03 & 0.26
+-0.03 & 0.05 & 0.11
+\\ -1.13 & -0.06 & 0.7
+\\ -0.65 & -0.03 & 0.26
 \end{pmatrix}
 ```
 
@@ -143,15 +143,15 @@ Verificamos haciendo los productos:
 
 ```math
 A \cdot A^{-1} = \begin{pmatrix}
-1 & 0 & 0 \\
-0 & 1 & 0 \\
-0 & 0 & 1
+1 & 0 & 0
+\\ 0 & 1 & 0
+\\ 0 & 0 & 1
 \end{pmatrix}
 \quad \text{también} \quad
 A^{-1} \cdot A = \begin{pmatrix}
-1 & 0 & 0 \\
-0 & 1 & 0 \\
-0 & 0 & 1
+1 & 0 & 0
+\\ 0 & 1 & 0
+\\ 0 & 0 & 1
 \end{pmatrix}
 ```
 
@@ -171,9 +171,9 @@ Adj A . A =
 
 ```math
 \begin{pmatrix}
-4 & -6 & -14 \\
-14 \; 0 & 7 & -87 \\
-80 & 4 & -32
+4 & -6 & -14
+\\ 14 \; 0 & 7 & -87
+\\ 80 & 4 & -32
 \end{pmatrix}
 ```
 
@@ -181,9 +181,9 @@ Recordamos un producto singular:
 
 ```math
 A \cdot \mathrm{AdjA} = \begin{pmatrix}
--124 & 0 & 0 \\
--0 & -124 & 0 \\
-0 & 0 & -124
+-124 & 0 & 0
+\\ -0 & -124 & 0
+\\ 0 & 0 & -124
 \end{pmatrix}
 ```
 
@@ -191,9 +191,9 @@ Verificamos:
 
 ```math
 A \cdot \frac{\mathrm{AdjA}}{|A|} = \begin{pmatrix}
-1 & 0 & 0 \\
-0 & 1 & 0 \\
-0 & 0 & 1
+1 & 0 & 0
+\\ 0 & 1 & 0
+\\ 0 & 0 & 1
 \end{pmatrix}
 ```
 

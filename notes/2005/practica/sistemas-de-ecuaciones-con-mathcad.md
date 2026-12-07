@@ -20,9 +20,9 @@ Resolvemos el siguiente Sistema:
 
 ```math
 \begin{cases}
-x + y + z = 3 \\
--y + 6z = 2 \\
-x + 3y - z = -1
+x + y + z = 3
+\\ -y + 6z = 2
+\\ x + 3y - z = -1
 \end{cases}
 ```
 
@@ -31,15 +31,15 @@ con el menú Matriz creamos las matrices:
 
 ```math
 B := \begin{pmatrix}
-1 & 1 & 1 \\
-0 & -1 & 6 \\
-1 & 3 & -1
+1 & 1 & 1
+\\ 0 & -1 & 6
+\\ 1 & 3 & -1
 \end{pmatrix}
 \qquad
 B1 := \begin{pmatrix}
-1 & 1 & 1 & 3 \\
-0 & -1 & 6 & 2 \\
-1 & 3 & -1 & -1
+1 & 1 & 1 & 3
+\\ 0 & -1 & 6 & 2
+\\ 1 & 3 & -1 & -1
 \end{pmatrix}
 ```
 
@@ -70,15 +70,15 @@ x,y,z. Haciendo clic fuera del cuadro aparece la solución:**
 
 ```math
 v := \begin{pmatrix}
-x + y + z = 3 \\
--y + 6z = 2 \\
-x + 3y - z = -1
+x + y + z = 3
+\\ -y + 6z = 2
+\\ x + 3y - z = -1
 \end{pmatrix}
 \mathrm{solve},
 \begin{pmatrix}
-x \\
-y \\
-z
+x
+\\ y
+\\ z
 \end{pmatrix}
 \rightarrow
 \begin{pmatrix}
@@ -97,10 +97,10 @@ Verificamos:
 
 ```math
 \begin{cases}
--x + 3y + z + 6w = -5 \\
-9x - y + 5z + 12w = -1 \\
-3x - 2y - 4z + 3w = -2 \\
--x + 12y - 6z + 9w = -10
+-x + 3y + z + 6w = -5
+\\ 9x - y + 5z + 12w = -1
+\\ 3x - 2y - 4z + 3w = -2
+\\ -x + 12y - 6z + 9w = -10
 \end{cases}
 ```
 
@@ -109,17 +109,17 @@ creamos la matriz de los coeficientes A y la matris ampliada A1
 
 ```math
 A := \begin{pmatrix}
--1 & 3 & 1 & 6 \\
-9 & -1 & 5 & 12 \\
-3 & -2 & -4 & 3 \\
--1 & 12 & -6 & 9
+-1 & 3 & 1 & 6
+\\ 9 & -1 & 5 & 12
+\\ 3 & -2 & -4 & 3
+\\ -1 & 12 & -6 & 9
 \end{pmatrix}
 \qquad
 A1 := \begin{pmatrix}
--1 & 3 & 1 & 6 & -5 \\
-9 & -1 & 5 & 12 & -1 \\
-3 & -2 & -4 & 3 & -2 \\
--1 & 12 & -6 & 9 & 10
+-1 & 3 & 1 & 6 & -5
+\\ 9 & -1 & 5 & 12 & -1
+\\ 3 & -2 & -4 & 3 & -2
+\\ -1 & 12 & -6 & 9 & 10
 \end{pmatrix}
 ```
 
@@ -137,17 +137,17 @@ Analizamos el valor del Rango de la matriz de los coficientes y la ampliada
 
 ```math
 u := \begin{pmatrix}
--x + 3y + z + 6w = -5 \\
-9x - y + 5z + 12w = -1 \\
-3x - 2y - 4z + 3w = -2 \\
--x + 12y - 6z + 9w = 10
+-x + 3y + z + 6w = -5
+\\ 9x - y + 5z + 12w = -1
+\\ 3x - 2y - 4z + 3w = -2
+\\ -x + 12y - 6z + 9w = 10
 \end{pmatrix}
 \mathrm{solve},
 \begin{pmatrix}
-x \\
-y \\
-z \\
-w
+x
+\\ y
+\\ z
+\\ w
 \end{pmatrix}
 \rightarrow
 \begin{pmatrix}
@@ -179,10 +179,10 @@ Verificamos:
 
 ```math
 AX := \begin{pmatrix}
--5 & 3 & 1 & 6 \\
--1 & -1 & 5 & 12 \\
--2 & -2 & -4 & 3 \\
-10 & 12 & -6 & 9
+-5 & 3 & 1 & 6
+\\ -1 & -1 & 5 & 12
+\\ -2 & -2 & -4 & 3
+\\ 10 & 12 & -6 & 9
 \end{pmatrix}
 \qquad
 |AX| = -7.56 \times 10^{3}
@@ -190,10 +190,10 @@ AX := \begin{pmatrix}
 
 ```math
 AY := \begin{pmatrix}
--1 & -5 & 1 & 6 \\
-9 & -1 & 5 & 12 \\
-3 & -2 & -4 & 3 \\
--1 & 10 & -6 & 9
+-1 & -5 & 1 & 6
+\\ 9 & -1 & 5 & 12
+\\ 3 & -2 & -4 & 3
+\\ -1 & 10 & -6 & 9
 \end{pmatrix}
 \qquad
 |AY| = -7.344 \times 10^{3}
@@ -201,10 +201,10 @@ AY := \begin{pmatrix}
 
 ```math
 AZ := \begin{pmatrix}
--1 & 3 & -5 & 6 \\
-9 & -1 & -1 & 12 \\
-3 & -2 & -2 & 3 \\
--1 & 12 & 10 & 9
+-1 & 3 & -5 & 6
+\\ 9 & -1 & -1 & 12
+\\ 3 & -2 & -2 & 3
+\\ -1 & 12 & 10 & 9
 \end{pmatrix}
 \qquad
 |AZ| = 216
@@ -212,10 +212,10 @@ AZ := \begin{pmatrix}
 
 ```math
 AW := \begin{pmatrix}
--1 & 3 & 1 & -5 \\
-9 & -1 & 5 & -1 \\
-3 & -2 & -4 & -2 \\
--1 & 12 & -6 & 10
+-1 & 3 & 1 & -5
+\\ 9 & -1 & 5 & -1
+\\ 3 & -2 & -4 & -2
+\\ -1 & 12 & -6 & 10
 \end{pmatrix}
 \qquad
 |AW| = 5.256 \times 10^{3}
@@ -259,10 +259,10 @@ Matriz Triangulada:
 
 ```math
 \mathrm{rref}(A1) = \begin{pmatrix}
-1 & 0 & 0 & 0 & 2.188 \\
-0 & 1 & 0 & 0 & 2.125 \\
-0 & 0 & 1 & 0 & -0.063 \\
-0 & 0 & 0 & 1 & -1.521
+1 & 0 & 0 & 0 & 2.188
+\\ 0 & 1 & 0 & 0 & 2.125
+\\ 0 & 0 & 1 & 0 & -0.063
+\\ 0 & 0 & 0 & 1 & -1.521
 \end{pmatrix}
 ```
 

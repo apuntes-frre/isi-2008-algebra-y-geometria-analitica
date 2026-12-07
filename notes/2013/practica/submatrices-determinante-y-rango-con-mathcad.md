@@ -19,23 +19,23 @@ B=
 
 ```math
 \begin{pmatrix}
--1 & 3 & 6 & 9 \\
-0 & 4 & 8 & 12 \\
-5 & 5 & 10 & 15 \\
--4 & 6 & 8 & 10
+-1 & 3 & 6 & 9
+\\ 0 & 4 & 8 & 12
+\\ 5 & 5 & 10 & 15
+\\ -4 & 6 & 8 & 10
 \end{pmatrix}
 \qquad
 \mathit{submatrix}(B,1,3,2,4) = \begin{pmatrix}
-3 & 6 & 9 \\
-4 & 8 & 12 \\
-5 & 10 & 15
+3 & 6 & 9
+\\ 4 & 8 & 12
+\\ 5 & 10 & 15
 \end{pmatrix}
 ```
 
 ```math
 \mathit{submatrix}(B,3,4,3,4) = \begin{pmatrix}
-10 & 15 \\
-8 & 10
+10 & 15
+\\ 8 & 10
 \end{pmatrix}
 ```
 
@@ -49,15 +49,15 @@ columnas.
 
 ```math
 C := \begin{pmatrix}
-2 & -5 \\
-10 & 0 \\
--6 & 7
+2 & -5
+\\ 10 & 0
+\\ -6 & 7
 \end{pmatrix}
 \qquad
 E := \begin{pmatrix}
-4 & -8 & 9 \\
-0 & 7 & -3 \\
-1 & 5 & -11
+4 & -8 & 9
+\\ 0 & 7 & -3
+\\ 1 & 5 & -11
 \end{pmatrix}
 ```
 
@@ -65,19 +65,19 @@ une dos matrices y las llamo D
 
 ```math
 D := \mathrm{augment}(C,E) = \left( \begin{pmatrix}
-2 & -5 & 4 & -8 & 9 \\
-10 & 0 & 0 & 7 & -3 \\
--6 & 7 & 1 & 5 & -11
+2 & -5 & 4 & -8 & 9
+\\ 10 & 0 & 0 & 7 & -3
+\\ -6 & 7 & 1 & 5 & -11
 \end{pmatrix} \right)
 ```
 
 ```math
 \mathrm{stack}\left(C^{T},E\right) = \begin{pmatrix}
-2 & 10 & -6 \\
--5 & 0 & 7 \\
-4 & -8 & 9 \\
-0 & 7 & -3 \\
-1 & 5 & -11
+2 & 10 & -6
+\\ -5 & 0 & 7
+\\ 4 & -8 & 9
+\\ 0 & 7 & -3
+\\ 1 & 5 & -11
 \end{pmatrix}
 ```
 
@@ -89,11 +89,11 @@ Creamos con la sentencia **identity** se indica el Nº de filas y columnas
 
 ```math
 \mathrm{identity}(5) = \begin{pmatrix}
-1 & 0 & 0 & 0 & 0 \\
-0 & 1 & 0 & 0 & 0 \\
-0 & 0 & 1 & 0 & 0 \\
-0 & 0 & 0 & 1 & 0 \\
-0 & 0 & 0 & 0 & 1
+1 & 0 & 0 & 0 & 0
+\\ 0 & 1 & 0 & 0 & 0
+\\ 0 & 0 & 1 & 0 & 0
+\\ 0 & 0 & 0 & 1 & 0
+\\ 0 & 0 & 0 & 0 & 1
 \end{pmatrix}
 ```
 
@@ -104,19 +104,19 @@ Creamos con la sentencia **identity** se indica el Nº de filas y columnas
 
 ```math
 V := \begin{pmatrix}
-2 \\
--4 \\
-6 \\
--5 \\
-0
+2
+\\ -4
+\\ 6
+\\ -5
+\\ 0
 \end{pmatrix}
 \qquad
 \mathrm{diag}(V) = \begin{pmatrix}
-2 & 0 & 0 & 0 & 0 \\
-0 & -4 & 0 & 0 & 0 \\
-0 & 0 & 6 & 0 & 0 \\
-0 & 0 & 0 & -5 & 0 \\
-0 & 0 & 0 & 0 & 0
+2 & 0 & 0 & 0 & 0
+\\ 0 & -4 & 0 & 0 & 0
+\\ 0 & 0 & 6 & 0 & 0
+\\ 0 & 0 & 0 & -5 & 0
+\\ 0 & 0 & 0 & 0 & 0
 \end{pmatrix}
 ```
 
@@ -128,15 +128,15 @@ Sistema Equivalente. Lo aplicamos en las matrices D y E ya están definidas
 
 ```math
 \mathrm{rref}(E) = \begin{pmatrix}
-1 & 0 & 0 \\
-0 & 1 & 0 \\
-0 & 0 & 1
+1 & 0 & 0
+\\ 0 & 1 & 0
+\\ 0 & 0 & 1
 \end{pmatrix}
 \qquad
 \mathrm{rref}(D) = \begin{pmatrix}
-1 & 0 & 0 & 0.7 & -0.3 \\
-0 & 1 & 0 & 1.4 & -1.842 \\
-0 & 0 & 1 & -0.6 & 0.097
+1 & 0 & 0 & 0.7 & -0.3
+\\ 0 & 1 & 0 & 1.4 & -1.842
+\\ 0 & 0 & 1 & -0.6 & 0.097
 \end{pmatrix}
 ```
 
@@ -148,21 +148,21 @@ Dada la matriz F. calculamos el determinante de la misma
 
 ```math
 F = \begin{pmatrix}
-12 & 15 & 18 & 21 \\
-16 & 20 & 24 & 28 \\
-20 & 25 & 30 & 35 \\
-24 & 30 & 36 & 42
+12 & 15 & 18 & 21
+\\ 16 & 20 & 24 & 28
+\\ 20 & 25 & 30 & 35
+\\ 24 & 30 & 36 & 42
 \end{pmatrix}
 ```
 
 ```math
 G = \begin{pmatrix}
--1 & 2 & 4 & 2 & 0 & -1 \\
--1 & -5 & 4 & 0 & -6 & 7 \\
-10 & -20 & 0 & 1 & -4 & -3 \\
-22 & -5 & 8 & -9 & 1 & 33 \\
-2 & -5 & 6 & 4 & -8 & 2 \\
--2 & -25 & 9 & -4 & 6 & 0
+-1 & 2 & 4 & 2 & 0 & -1
+\\ -1 & -5 & 4 & 0 & -6 & 7
+\\ 10 & -20 & 0 & 1 & -4 & -3
+\\ 22 & -5 & 8 & -9 & 1 & 33
+\\ 2 & -5 & 6 & 4 & -8 & 2
+\\ -2 & -25 & 9 & -4 & 6 & 0
 \end{pmatrix}
 ```
 
@@ -173,9 +173,9 @@ H
 
 ```math
 H = \mathit{submatrix}(F,1,3,2,4) = \begin{pmatrix}
-15 & 18 & 21 \\
-20 & 24 & 28 \\
-25 & 30 & 35
+15 & 18 & 21
+\\ 20 & 24 & 28
+\\ 25 & 30 & 35
 \end{pmatrix}
 ```
 
@@ -186,8 +186,8 @@ la llamamos M
 
 ```math
 M = \mathit{submatrix}(3,4,3,4) = \begin{pmatrix}
-30 & 35 \\
-36 & 42
+30 & 35
+\\ 36 & 42
 \end{pmatrix}
 \qquad
 |M| = 0

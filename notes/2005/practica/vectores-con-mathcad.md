@@ -20,24 +20,24 @@ i := 0 \,..\, 4
 ```math
 x_i := \begin{array}{|r|}
 \hline
--6 \\
-\hline
-3 \\
-\hline
-5 \\
-\hline
-0 \\
-\hline
-2 \\
-\hline
+-6
+\\ \hline
+3
+\\ \hline
+5
+\\ \hline
+0
+\\ \hline
+2
+\\ \hline
 \end{array}
 \qquad
 x = \begin{pmatrix}
--6 \\
-3 \\
-5 \\
-0 \\
-2
+-6
+\\ 3
+\\ 5
+\\ 0
+\\ 2
 \end{pmatrix}
 ```
 
@@ -69,19 +69,19 @@ Columns= 1
 
 ```math
 v := \begin{pmatrix}
--1 \\
-5 \\
--7 \\
-8 \\
-6
+-1
+\\ 5
+\\ -7
+\\ 8
+\\ 6
 \end{pmatrix}
 \qquad
 u := \begin{pmatrix}
--2 \\
-4 \\
-1 \\
-0 \\
--7
+-2
+\\ 4
+\\ 1
+\\ 0
+\\ -7
 \end{pmatrix}
 ```
 
@@ -94,19 +94,19 @@ número de componentes y el signo + o - y luego =
 
 ```math
 v + u = \begin{pmatrix}
--3 \\
-9 \\
--6 \\
-8 \\
--1
+-3
+\\ 9
+\\ -6
+\\ 8
+\\ -1
 \end{pmatrix}
 \qquad
 v - u = \begin{pmatrix}
-1 \\
-1 \\
--8 \\
-8 \\
-13
+1
+\\ 1
+\\ -8
+\\ 8
+\\ 13
 \end{pmatrix}
 ```
 
@@ -128,21 +128,21 @@ Definimos para hacer los cálculos los siguientes vectores
 
 ```math
 i := \begin{pmatrix}
-1 \\
-0 \\
-0
+1
+\\ 0
+\\ 0
 \end{pmatrix}
 \qquad
 j := \begin{pmatrix}
-0 \\
-1 \\
 0
+\\ 1
+\\ 0
 \end{pmatrix}
 \qquad
 k := \begin{pmatrix}
-0 \\
-0 \\
-1
+0
+\\ 0
+\\ 1
 \end{pmatrix}
 ```
 
@@ -159,9 +159,9 @@ x ***y*** con el hacemos el producto vectorial de w x s
 
 ```math
 \vec{w} \times \vec{s} = \begin{pmatrix}
--29 \\
-25 \\
-22
+-29
+\\ 25
+\\ 22
 \end{pmatrix}
 ```
 
@@ -172,21 +172,21 @@ que definimos anteriormente obtenemos el vector fundamental perpendicular
 
 ```math
 \vec{i} \times \vec{j} = \begin{pmatrix}
-0 \\
-0 \\
-1
+0
+\\ 0
+\\ 1
 \end{pmatrix}
 \qquad
 \vec{j} \times \vec{k} = \begin{pmatrix}
-1 \\
-0 \\
-0
+1
+\\ 0
+\\ 0
 \end{pmatrix}
 \qquad
 \vec{k} \times \vec{i} = \begin{pmatrix}
-0 \\
-1 \\
 0
+\\ 1
+\\ 0
 \end{pmatrix}
 ```
 
@@ -194,21 +194,21 @@ Observar como este producto no es conmutativo ya que varía el signo
 
 ```math
 \vec{j} \times \vec{i} = \begin{pmatrix}
-0 \\
-0 \\
--1
+0
+\\ 0
+\\ -1
 \end{pmatrix}
 \qquad
 \vec{k} \times \vec{j} = \begin{pmatrix}
--1 \\
-0 \\
-0
+-1
+\\ 0
+\\ 0
 \end{pmatrix}
 \qquad
 \vec{i} \times \vec{k} = \begin{pmatrix}
-0 \\
--1 \\
 0
+\\ -1
+\\ 0
 \end{pmatrix}
 ```
 
@@ -216,15 +216,15 @@ Observar como este producto no es conmutativo ya que varía el signo
 
 ```math
 \vec{w} = \begin{pmatrix}
-5 \\
--3 \\
-10
+5
+\\ -3
+\\ 10
 \end{pmatrix}
 \qquad
 \vec{s} = \begin{pmatrix}
--1 \\
-5 \\
--7
+-1
+\\ 5
+\\ -7
 \end{pmatrix}
 ```
 
