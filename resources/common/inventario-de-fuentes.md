@@ -38,10 +38,10 @@ Word.
 | `4-Sist_Ecuacion_Hoja_1_2_3_.doc` | 188416 | `822e25638eb22dde50c5e20b0beb79019ee48c5c99cf2ad88ecd5c154aaea2ce` | DOC, 3 pp. según LibreOffice | AGA-b | transcrito: [sistemas de ecuaciones](../../notes/2013/practica/sistemas-de-ecuaciones-con-mathcad.md) |
 | `5-Sist-ec hoja 9,10,11.rtf` | 207673 | `970e9d70cd47e450fd338e9f44925801bcc851cd7e52c9582fc21c8896443367` | RTF, 4 pp. según LibreOffice | AGA-b | transcrito: [sistemas de ecuaciones](../../notes/2005/practica/sistemas-de-ecuaciones-con-mathcad.md) |
 | `7-vect hoja 14,15.rtf` | 95538 | `6593cda6d8942ba4dc8f564f969b50087aa080d94fdc592b890ebe205ed3b619` | RTF, 2 pp. según LibreOffice | AGA-b | transcrito: [vectores](../../notes/2005/practica/vectores-con-mathcad.md) |
-| `U 1 - Vectores .pdf` | 697158 | `471b8459779bf2bc22ced08449978e4929a2e4e3ea2b555922e3ad9987f8a197` | PDF, 16 pp. | AGA-c | pendiente |
-| `VECTORES_1_.pptx` | 374309 | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | PPTX, 23 diapositivas | AGA-c | pendiente |
-| `VECTORES_2_.pptx` | 254451 | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | PPTX, 18 diapositivas | AGA-c | pendiente |
-| `VECTORES_3_.pptx` | 289807 | `7edc3040cdcd03f62224f869e01c2f0fa3c8b06b4f367774ed6d0834521b596c` | PPTX, 21 diapositivas | AGA-c | pendiente |
+| `U 1 - Vectores .pdf` | 697158 | `471b8459779bf2bc22ced08449978e4929a2e4e3ea2b555922e3ad9987f8a197` | PDF, 16 pp. | AGA-c | transcrito: [vectores (apunte)](../../notes/2015/teoria/vectores-apunte.md) |
+| `VECTORES_1_.pptx` | 374309 | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | PPTX, 23 diapositivas | AGA-c | transcrito: [definición y módulo](../../notes/2014/teoria/vectores-definicion-y-modulo-presentacion.md) |
+| `VECTORES_2_.pptx` | 254451 | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | PPTX, 18 diapositivas | AGA-c | transcrito: [operaciones y producto escalar](../../notes/2014/teoria/vectores-operaciones-y-producto-escalar-presentacion.md) |
+| `VECTORES_3_.pptx` | 289807 | `7edc3040cdcd03f62224f869e01c2f0fa3c8b06b4f367774ed6d0834521b596c` | PPTX, 21 diapositivas | AGA-c | transcrito: [producto vectorial y mixto](../../notes/2014/teoria/vectores-producto-vectorial-y-mixto-presentacion.md) |
 | `Power point Matrices 1.pptx` | 235334 | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | PPTX, 29 diapositivas | AGA-d | pendiente |
 | `Power point Matrices 2.pptx` | 154971 | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | PPTX, 26 diapositivas | AGA-d | pendiente |
 | `U  2 MATRICES.pdf` | 721705 | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | PDF, 11 pp. | AGA-d | pendiente |

@@ -12,20 +12,30 @@ originales no se modificaron. Ningún original está en una carpeta de año: el 
 de esta carpeta es el que declara cada documento. La fecha de los archivos en
 OneDrive (2016-05-13 para casi todos) es la de la copia, no una fecha impresa.
 
-Este año reúne dos originales del lote AGA-a (programa de la cátedra). El año
-sale del texto: la planificación dice «Ciclo Lectivo: 2014» y el cronograma,
-«CRONOGRAMA DE CLASES 2014».
+Este año reúne dos originales del lote AGA-a (programa de la cátedra) y tres del
+lote AGA-c (presentaciones de la Unidad 1, Vectores). El año del programa sale
+del texto: la planificación dice «Ciclo Lectivo: 2014» y el cronograma,
+«CRONOGRAMA DE CLASES 2014». Las tres presentaciones no imprimen año: se ubican
+en 2014 por la fecha de última modificación de sus metadatos (2014-11-05 las dos
+primeras y 2014-04-09 la tercera), que no es una fecha impresa; ver las
+decisiones pendientes de la cola.
 
 | Original | SHA-256 | Extensión | Destino |
 | -- | -- | -- | -- |
 | `Planificacion_Alg_y_G_A_2014_2_1_.docx` | `e157ef44962dbd869291565ce4c12becd1ed0276b95e4758d3d61fc24daf5645` | 40733 bytes, 13 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2014/teoria/planificacion-de-la-catedra.md) |
 | `Cronograma_alg_y_g.a._2014_2_.docx` | `c994ca48c733c4ffe4fcf8581a3a78b1cfc24f2f5eee6d062dcc8e2b1767f549` | 13738 bytes, 2 páginas según Word y LibreOffice | [cronograma de clases](../../notes/2014/teoria/cronograma-de-clases.md) |
+| `VECTORES_1_.pptx` | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | 374309 bytes, 23 diapositivas | [definición y módulo (presentación)](../../notes/2014/teoria/vectores-definicion-y-modulo-presentacion.md) |
+| `VECTORES_2_.pptx` | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | 254451 bytes, 18 diapositivas | [operaciones y producto escalar (presentación)](../../notes/2014/teoria/vectores-operaciones-y-producto-escalar-presentacion.md) |
+| `VECTORES_3_.pptx` | `7edc3040cdcd03f62224f869e01c2f0fa3c8b06b4f367774ed6d0834521b596c` | 289807 bytes, 21 diapositivas | [producto vectorial y mixto (presentación)](../../notes/2014/teoria/vectores-producto-vectorial-y-mixto-presentacion.md) |
 
 Autoría: ninguno de los dos documentos imprime un autor. La planificación nombra
 al director del área y al equipo docente (profesores y auxiliares, con sus
 horarios) y esos nombres se publican como constan; ver las decisiones pendientes
 de la cola. Los metadatos de los DOCX traen nombres de usuario de Windows y
-fechas de creación (2014-03-06); no se publican los nombres.
+fechas de creación (2014-03-06); no se publican los nombres. Las tres
+presentaciones tampoco imprimen autor: el pie de cada diapositiva dice «UTN
+FRRe». Sus metadatos traen nombres de usuario (de la plantilla y de la última
+modificación) que no se publican.
 
 ## Planificación de la cátedra 2014
 
@@ -82,3 +92,97 @@ fechas de creación (2014-03-06); no se publican los nombres.
 ### Pérdidas y pendientes
 
 - Ninguna.
+
+## Presentaciones de la Unidad 1: Vectores (VECTORES_1, 2 y 3)
+
+Tres presentaciones PPTX sobre la Unidad 1 (definición y módulo; operaciones y
+producto escalar; producto vectorial y mixto), con 23, 18 y 21 diapositivas.
+Ninguna imprime año ni autor; ver «Origen e inventario».
+
+### Herramientas
+
+- LibreOffice 26.8.0.0.alpha0 (perfil temporal aislado) para renderizar los tres
+  PPTX a PDF y Poppler 26.12.0 (`pdftoppm`) para obtener una imagen de cada
+  diapositiva. MarkItDown 0.1.10 para la primera extracción del texto y el XML
+  de cada diapositiva (`ppt/slides/slideN.xml`) como referencia del texto
+  exacto, incluidos los cuadros de texto y su orden.
+- Ecuaciones: son 115 objetos OLE `Equation.3` (Equation Editor/MathType 3.x):
+  19 en VECTORES_1, 51 en VECTORES_2 y 45 en VECTORES_3. MarkItDown los omite y
+  LibreOffice los dibuja con errores (en las diapositivas 10 y 11 de VECTORES_2
+  salen espejadas). Se decodificaron con un decodificador MTEF v3 propio, un
+  script temporal que no forma parte del repo, a texto con estructura
+  (fracciones, subíndices, vectores, matrices), y la nota se escribió contra esa
+  decodificación y contra la lectura visual de cada diapositiva. Esa lectura la
+  hizo un modelo con visión; sin revisión humana.
+- Figuras: cinco diagramas son dibujos nativos de PowerPoint (formas y rótulos),
+  no imágenes incrustadas. Se recortaron del render y se publican como PNG en
+  `resources/2014/vectores-presentaciones/`: `definicion-y-modulo/`
+  (diapositivas 6, 8 y 9), `operaciones-y-producto-escalar/` (diapositiva 12) y
+  `producto-vectorial-y-mixto/` (diapositiva 2). Las demás figuras de las
+  presentaciones son imágenes incrustadas que no se publican (ver abajo).
+
+### Comprobaciones
+
+- Revisadas una por una las 62 diapositivas renderizadas (23 + 18 + 21).
+- Comparación del texto de cada nota con el texto de los XML de las
+  diapositivas, palabra por palabra (bolsa de palabras, sin las ecuaciones ni
+  las notas sobre el original): no falta ninguna palabra del original en
+  VECTORES_2 ni en VECTORES_3. En VECTORES_1 faltan «sistemas» y «coordenadas»
+  una vez porque el título de la diapositiva 10 figura dos veces en el archivo
+  (marcador de título y cuadro de texto superpuesto) y se transcribe una. Las
+  palabras que agrega cada nota son los títulos de diapositiva, «Diapositiva» y
+  las descripciones de las imágenes no publicadas y del enunciado de la
+  diapositiva 13 de VECTORES_2.
+- Ecuaciones: se comparó, diapositiva por diapositiva, el conjunto de letras,
+  cifras y símbolos del LaTeX de la nota con el de la decodificación MTEF. Las
+  diferencias que quedan son ajenas a las fórmulas: rótulos que ya están dentro
+  de las figuras recortadas (`A`, `B`, `α`, `Proy`, `v` de las diapositivas 8 de
+  VECTORES_1 y 2 de VECTORES_3), texto corrido que la nota escribe como
+  matemática en línea (por ejemplo, el enunciado de la diapositiva 13 de
+  VECTORES_2) y los objetos ocultos de abajo.
+- Cada nota termina con «Notas sobre el original», que lista las erratas y
+  particularidades conservadas sin corregir (huecos en el texto, grados escritos
+  como `90^{0}`, etc.).
+
+### Imágenes incrustadas que no se publican
+
+Las presentaciones incluyen 18 imágenes ráster tomadas de sitios de terceros o
+de archivos locales de origen desconocido, sin licencia indicada. No se
+publican; cada nota las describe con un recuadro «[Imagen no publicada]» en su
+lugar. El texto alternativo de cada imagen (URL o ruta de origen) permite
+identificarla en el original. Además, los tres PPTX traen la misma textura de 16
+× 16 px del tema (`image1.jpeg`), que no es contenido.
+
+| Presentación | Diapositiva | Archivo en el PPTX | Origen según el texto alternativo |
+| -- | -- | -- | -- |
+| VECTORES_1 | 3 | `image2.jpeg` | blogspot.com, `vectores.jpg` |
+| VECTORES_1 | 4 | `image3.png` | archivo local `…\Desktop\PL.png` |
+| VECTORES_1 | 5 | `image4.jpeg` | blogspot.com, `vect4.jpg` |
+| VECTORES_1 | 7 | `image5.png` | blogspot.com, `definicion+vector.png` |
+| VECTORES_1 | 12 | `image10.png` | archivo local `…\Desktop\s.png` |
+| VECTORES_1 | 15 | `image15.jpeg` | docencia.udea.edu.co, `fig335b.jpg` |
+| VECTORES_1 | 16 | `image16.png` | archivo local `…\Desktop\r3.png` |
+| VECTORES_1 | 20 | `image22.jpeg` | blogspot.com, `vectores+5.jpg` |
+| VECTORES_1 | 21 | `image24.gif` | «Distancia010»; coincide con la figura de la p. 5 del [apunte](../../notes/2015/teoria/vectores-apunte.md) |
+| VECTORES_2 | 1 | `image2.gif` | miportal.edu.sv, `cuerpo_Vector5.gif` |
+| VECTORES_2 | 5 | `image13.jpeg` | upload.wikimedia.org, `Resta_de_vectores.JPG` |
+| VECTORES_2 | 13 | `image36.png` | archivo local `…\Desktop\cup.png`; imagen del enunciado, transcrito como texto |
+| VECTORES_3 | 4 | `image15.jpeg` | docencia.udea.edu.co, `Fig362.jpg` |
+| VECTORES_3 | 4 | `image16.jpeg` | blogspot.com, `image001.jpg` |
+| VECTORES_3 | 6 | `image19.png` | upload.wikimedia.org, `Crossproduct.png` |
+| VECTORES_3 | 7 | `image24.jpeg` | miniatura de Google (`gstatic.com`) |
+| VECTORES_3 | 9 | `image27.jpeg` | miniatura de Google (`gstatic.com`) |
+| VECTORES_3 | 17 | `image42.jpeg` | miniatura de Google (`gstatic.com`) |
+
+### Pérdidas y pendientes
+
+- No se publican las 18 imágenes de la tabla anterior; la decisión sobre su
+  procedencia queda para el usuario.
+- Huecos del original, señalados con un comentario o una nota: en VECTORES_1,
+  diapositivas 8, 13 y 20 (falta un símbolo de vector o de segmento) y, en
+  VECTORES_2, el símbolo del ángulo en blanco de la diapositiva 12.
+- Objetos ocultos: las diapositivas 15 a 18 de VECTORES_2 y 1 a 7 de VECTORES_3
+  traen un objeto de ecuación diminuto con `B⃗` que no se ve en el render; no se
+  transcribió.
+- La fidelidad de las ecuaciones se apoya en la decodificación MTEF y en una
+  lectura con visión sin revisión humana.
