@@ -20,6 +20,11 @@ y las dos fotos de `Fotos Modelos` llevan la fecha 2015-09-28 en el nombre y
 fotografían el «Tercer examen parcial», que el cronograma 2015 ubica del
 22/09/15 al 28/09/15 (Unidad 5).
 
+Además reúne un original del lote AGA-c, el apunte de la Unidad 1 (Vectores),
+que no imprime año: se ubica en 2015 por la fecha de creación del PDF
+(2015-03-15), que consta en sus metadatos y no es una fecha impresa; ver las
+decisiones pendientes de la cola.
+
 | Original | SHA-256 | Extensión | Destino |
 | -- | -- | -- | -- |
 | `PLANIFICACIÓN ÁLGEBRA Y G.A..docx` | `73a235e9ada1e2650a595e4a1f47e321b51429810530192170c7fe09b1983c02` | 52267 bytes, 15 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2015/teoria/planificacion-de-la-catedra.md) |
@@ -27,16 +32,19 @@ fotografían el «Tercer examen parcial», que el cronograma 2015 ubica del
 | `Ranking Álgebra y Geometría Analítica.xlsx` | `c21a10d7efe490c651ef8c7f02d61ef1462b2a0cf36534398c969aa44ef4efb4` | 13263 bytes, 2 hojas (Temas, Mesas) | [ranking de temas y mesas](../../notes/2015/teoria/ranking-de-temas-y-mesas-2015-03-04.md) |
 | `Fotos Modelos/IMG-20150928-WA0015.jpg` | `4657c98b0665bf9467539cede2686de6483868686c8ec614c269c55a60a217b6` | 122605 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) |
 | `Fotos Modelos/IMG-20150928-WA0019.jpg` | `afd3a9f2725973aa5594dc1f75b19ed7cf25f734f911a24c6d1260200f503ffb` | 122636 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) (misma hoja) |
+| `U 1 - Vectores .pdf` | `471b8459779bf2bc22ced08449978e4929a2e4e3ea2b555922e3ad9987f8a197` | 697158 bytes, 16 páginas A4 | [apunte de vectores](../../notes/2015/teoria/vectores-apunte.md) |
 
-Autoría: ningún original imprime un autor. La planificación nombra al director
-del área y al equipo docente (con sus horarios) y esos nombres se publican como
-constan; el cronograma no nombra a nadie; el ranking es una planilla de
-estudiantes («las que tengo anotadas») sin autor ni editor en los metadatos; las
-fotos son de una hoja impresa de la cátedra. Los metadatos del DOCX y del PDF
-traen nombres de usuario y el nombre de un sitio web en el campo de autor; no se
-publican. Fechas de los metadatos: DOCX creado el 2015-03-09 y modificado el
-2015-06-01; PDF creado el 2015-04-19 (Word 2007); XLSX creado el 2015-03-04. Las
-fotos no se publican.
+Autoría: ningún original de los cinco primeros imprime un autor; el apunte de
+vectores, en cambio, imprime «Prof. Carmen Graciela Del Valle» en el pie de cada
+página, y ese nombre se publica como consta (ver las decisiones pendientes de la
+cola). La planificación nombra al director del área y al equipo docente (con sus
+horarios) y esos nombres se publican como constan; el cronograma no nombra a
+nadie; el ranking es una planilla de estudiantes («las que tengo anotadas») sin
+autor ni editor en los metadatos; las fotos son de una hoja impresa de la
+cátedra. Los metadatos del DOCX y del PDF traen nombres de usuario y el nombre
+de un sitio web en el campo de autor; no se publican. Fechas de los metadatos:
+DOCX creado el 2015-03-09 y modificado el 2015-06-01; PDF creado el 2015-04-19
+(Word 2007); XLSX creado el 2015-03-04. Las fotos no se publican.
 
 ## Planificación de la cátedra 2015
 
@@ -138,3 +146,50 @@ fotos no se publican.
 ### Pérdidas y pendientes
 
 - Ninguna ilegible.
+
+## Apunte de la Unidad 1: Vectores
+
+Apunte de 16 páginas A4, creado con Word 2007, con el título «ÁLGEBRA Y
+GEOMETRÍA ANALÍTICA» en los metadatos. El pie de cada página imprime «Prof.
+Carmen Graciela Del Valle» y «Página N». Los metadatos traen también un nombre
+de usuario en el campo de autor; no se publica. No imprime año; ver «Origen e
+inventario».
+
+### Herramientas
+
+- Poppler 26.12.0: `pdftotext -layout` y `-raw` para el texto, `pdfinfo` para
+  los metadatos y `pdftoppm` (110 dpi) para renderizar las 16 páginas.
+- PyMuPDF 1.28.2 (el motor de PyMuPDF4LLM) para recortar a 200 dpi las 22
+  figuras y las fórmulas dudosas.
+- Las fórmulas están en Cambria Math, cuyo texto no se extrae, y en objetos de
+  Equation Editor; por eso se transcribieron desde la imagen de cada página. Esa
+  lectura la hizo un modelo con visión; sin revisión humana.
+- Las figuras (22 PNG) están en `resources/2015/vectores-apunte/`, con el número
+  de página en el nombre.
+
+### Comprobaciones
+
+- Revisadas una por una las 16 páginas renderizadas; las fórmulas dudosas se
+  compararon con recortes ampliados.
+- Alineación palabra por palabra de la prosa de la nota con `pdftotext -raw`:
+  solo difieren los encabezados y pies de página, el texto de las ecuaciones,
+  las direcciones web y el texto que está dentro de las figuras; no falta
+  ninguna palabra de la prosa.
+- Conteos contra el original: 16 páginas, 22 figuras, 2 tablas (la del producto
+  escalar de versores y la del producto vectorial de versores), 11 actividades
+  (1 a 11) y la bibliografía de cuatro obras. Las páginas están marcadas con
+  comentarios `<!-- Página N -->`.
+- La nota termina con «Notas sobre el original», que lista las erratas y
+  particularidades conservadas sin corregir.
+
+### Pérdidas y pendientes
+
+- La figura de la diferencia de vectores (p. 7, en colores) y la de la distancia
+  entre dos puntos (p. 5) parecen tomadas de la web; se publican porque el
+  apunte es un documento de la cátedra, pero la decisión sobre su procedencia
+  queda para el usuario. La figura de la distancia coincide con la imagen de la
+  diapositiva 21 de la
+  [presentación](../../notes/2014/teoria/vectores-definicion-y-modulo-presentacion.md),
+  que no se publica.
+- La fidelidad de las ecuaciones se apoya en una lectura con visión sin revisión
+  humana.
