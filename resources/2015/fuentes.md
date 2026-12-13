@@ -25,6 +25,12 @@ que no imprime año: se ubica en 2015 por la fecha de creación del PDF
 (2015-03-15), que consta en sus metadatos y no es una fecha impresa; ver las
 decisiones pendientes de la cola.
 
+Y reúne los tres originales del lote AGA-d, Unidad 2 (Matrices): el apunte y dos
+presentaciones. Ninguno imprime año: se ubican en 2015 por la fecha de creación
+del PDF (2015-03-22) y por la de última modificación de los PPTX (2015-04-14 y
+2015-04-17), que no son fechas impresas; ver las decisiones pendientes de la
+cola.
+
 | Original | SHA-256 | Extensión | Destino |
 | -- | -- | -- | -- |
 | `PLANIFICACIÓN ÁLGEBRA Y G.A..docx` | `73a235e9ada1e2650a595e4a1f47e321b51429810530192170c7fe09b1983c02` | 52267 bytes, 15 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2015/teoria/planificacion-de-la-catedra.md) |
@@ -33,6 +39,9 @@ decisiones pendientes de la cola.
 | `Fotos Modelos/IMG-20150928-WA0015.jpg` | `4657c98b0665bf9467539cede2686de6483868686c8ec614c269c55a60a217b6` | 122605 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) |
 | `Fotos Modelos/IMG-20150928-WA0019.jpg` | `afd3a9f2725973aa5594dc1f75b19ed7cf25f734f911a24c6d1260200f503ffb` | 122636 bytes, JPEG de 1200 × 1600 px | [tercer examen parcial](../../notes/2015/practica/tercer-examen-parcial.md) (misma hoja) |
 | `U 1 - Vectores .pdf` | `471b8459779bf2bc22ced08449978e4929a2e4e3ea2b555922e3ad9987f8a197` | 697158 bytes, 16 páginas A4 | [apunte de vectores](../../notes/2015/teoria/vectores-apunte.md) |
+| `U  2 MATRICES.pdf` | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | 721705 bytes, 11 páginas carta | [apunte de matrices](../../notes/2015/teoria/matrices-apunte.md) |
+| `Power point Matrices 1.pptx` | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | 235334 bytes, 29 diapositivas | [tipos y operaciones (presentación)](../../notes/2015/teoria/matrices-tipos-y-operaciones-presentacion.md) |
+| `Power point Matrices 2.pptx` | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | 154971 bytes, 26 diapositivas | [producto, partición y rango (presentación)](../../notes/2015/teoria/matrices-producto-particion-y-rango-presentacion.md) |
 
 Autoría: ningún original de los cinco primeros imprime un autor; el apunte de
 vectores, en cambio, imprime «Prof. Carmen Graciela Del Valle» en el pie de cada
@@ -193,3 +202,66 @@ inventario».
   que no se publica.
 - La fidelidad de las ecuaciones se apoya en una lectura con visión sin revisión
   humana.
+
+## Unidad 2: Matrices (apunte y dos presentaciones)
+
+El apunte es un PDF de 11 páginas carta creado con Word 2007, con el encabezado
+«UTN- FRRe- Álgebra y Geometría Analítica» en cada página. El título de sus
+metadatos dice «UTN- FRRe- Tecnicatura Superior en Seguridad Vial 2012», que no
+coincide con el encabezado impreso (parece venir de un documento usado como
+base). Las presentaciones tienen 29 y 26 diapositivas. Ningún original imprime
+autor. Los metadatos traen nombres de usuario y de la plantilla, que no se
+publican.
+
+### Herramientas
+
+- Poppler 26.12.0: `pdftotext -layout` y `-raw` para el texto, `pdfimages` para
+  el inventario de imágenes y `pdftoppm` para renderizar las 11 páginas.
+- PyMuPDF 1.28.2 (el motor de PyMuPDF4LLM) para ubicar y ampliar las imágenes de
+  fórmulas del apunte y recortar las figuras. Las fórmulas del apunte son
+  imágenes o texto en Cambria Math, así que se transcribieron desde la imagen de
+  cada página; esa lectura la hizo un modelo con visión, sin revisión humana.
+- LibreOffice 26.8.0.0.alpha0 (perfil temporal aislado) para renderizar las
+  presentaciones, y MarkItDown 0.1.10 para la primera extracción del texto. El
+  texto de cada diapositiva se cotejó con `ppt/slides/slideN.xml`.
+- Ecuaciones de las presentaciones: 66 objetos OLE `Equation.3` (45 y 21), que
+  MarkItDown omite. Se decodificaron (MTEF v3) con un script temporal que no
+  forma parte del repo.
+- Figuras publicadas: tres del apunte (las matrices de la página 3 con las
+  diagonales y los recuadros de colores) en `resources/2015/matrices-apunte/` y
+  una de la diapositiva 3 de la segunda presentación en
+  `resources/2015/matrices-presentaciones/producto-particion-y-rango/`,
+  recortada de una copia del render a la que se le quitó el texto que se
+  superponía.
+
+### Comprobaciones
+
+- Revisadas las 11 páginas y las 55 diapositivas renderizadas.
+- Las matrices que están en los objetos de ecuación (41 en la primera
+  presentación y 31 en la segunda) coinciden con las de las notas, comparadas
+  por programa diapositiva por diapositiva. Las matrices del apunte se
+  compararon a ojo con las imágenes ampliadas.
+- La prosa del apunte se comparó palabra por palabra con `pdftotext -raw`: solo
+  faltan los símbolos de las fórmulas, la dirección web (que está en la nota
+  como enlace) y los rótulos de la tabla de tipos, convertidos en apartados.
+- Las flechas y signos tachados que las presentaciones forman con líneas
+  dibujadas («≠» y «⇏») se comprobaron en el render.
+
+### Imágenes que no se publican
+
+Las dos fórmulas que las presentaciones incluyen como imagen (diapositivas 16 y
+28 de la primera; la de la 28 declara como origen
+`personal5.iddeo.es/ztt/Tem/T6_Image26.gif`) se transcriben como fórmulas y las
+imágenes no se publican. Las dos capturas de la página 4 del apunte (matrices
+triangulares, con el mismo contenido que las diapositivas 20 y 21) también se
+transcriben como texto y fórmulas. Las texturas de fondo de las presentaciones
+no son contenido.
+
+### Pérdidas y pendientes
+
+- Los colores, la negrita de las matrices de la página 10 y de la diapositiva 15
+  y el diseño de las tablas no se reproducen.
+- Las erratas de los originales se conservan y se listan en «Notas sobre el
+  original» de cada nota.
+- La fidelidad de las fórmulas del apunte se apoya en una lectura con visión sin
+  revisión humana.

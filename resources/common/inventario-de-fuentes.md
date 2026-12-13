@@ -42,9 +42,9 @@ Word.
 | `VECTORES_1_.pptx` | 374309 | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | PPTX, 23 diapositivas | AGA-c | transcrito: [definición y módulo](../../notes/2014/teoria/vectores-definicion-y-modulo-presentacion.md) |
 | `VECTORES_2_.pptx` | 254451 | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | PPTX, 18 diapositivas | AGA-c | transcrito: [operaciones y producto escalar](../../notes/2014/teoria/vectores-operaciones-y-producto-escalar-presentacion.md) |
 | `VECTORES_3_.pptx` | 289807 | `7edc3040cdcd03f62224f869e01c2f0fa3c8b06b4f367774ed6d0834521b596c` | PPTX, 21 diapositivas | AGA-c | transcrito: [producto vectorial y mixto](../../notes/2014/teoria/vectores-producto-vectorial-y-mixto-presentacion.md) |
-| `Power point Matrices 1.pptx` | 235334 | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | PPTX, 29 diapositivas | AGA-d | pendiente |
-| `Power point Matrices 2.pptx` | 154971 | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | PPTX, 26 diapositivas | AGA-d | pendiente |
-| `U  2 MATRICES.pdf` | 721705 | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | PDF, 11 pp. | AGA-d | pendiente |
+| `Power point Matrices 1.pptx` | 235334 | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | PPTX, 29 diapositivas | AGA-d | transcrito: [tipos y operaciones](../../notes/2015/teoria/matrices-tipos-y-operaciones-presentacion.md) |
+| `Power point Matrices 2.pptx` | 154971 | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | PPTX, 26 diapositivas | AGA-d | transcrito: [producto, partición y rango](../../notes/2015/teoria/matrices-producto-particion-y-rango-presentacion.md) |
+| `U  2 MATRICES.pdf` | 721705 | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | PDF, 11 pp. | AGA-d | transcrito: [matrices (apunte)](../../notes/2015/teoria/matrices-apunte.md) |
 | `DETERMINANTES_1_.pptx` | 79313 | `9b2ea54cd3b0a48834bb17418c6c7a562c212be088616018f38e217014cd8b41` | PPTX, 6 diapositivas | AGA-e | pendiente |
 | `DETERMINANTES_2_.pptx` | 168361 | `30e29d8d335627653831b9efdad5620a287ac4b42e134b699824c352f42b22c3` | PPTX, 23 diapositivas | AGA-e | pendiente |
 | `Teoría Determinantes.docx` | 50796 | `bbe6a394b189608dc16284fca2e00e1aac17ca85b51ceb2e41b82ccf3c48ce86` | DOCX, 8 pp. según LibreOffice (sin dato de Word) | AGA-e | pendiente |
