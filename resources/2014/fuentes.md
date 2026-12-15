@@ -20,6 +20,13 @@ en 2014 por la fecha de última modificación de sus metadatos (2014-11-05 las d
 primeras y 2014-04-09 la tercera), que no es una fecha impresa; ver las
 decisiones pendientes de la cola.
 
+Reúne además las dos presentaciones del lote AGA-e (Unidad 3, Determinantes:
+`DETERMINANTES_1_.pptx` y `DETERMINANTES_2_.pptx`). Tampoco imprimen año: se
+ubican en 2014 por la fecha de última modificación de sus metadatos (2014-11-05
+las dos), que no es una fecha impresa; ver las decisiones pendientes de la cola.
+El apunte de la misma unidad está en 2015 (ver
+[fuentes 2015](../2015/fuentes.md)).
+
 | Original | SHA-256 | Extensión | Destino |
 | -- | -- | -- | -- |
 | `Planificacion_Alg_y_G_A_2014_2_1_.docx` | `e157ef44962dbd869291565ce4c12becd1ed0276b95e4758d3d61fc24daf5645` | 40733 bytes, 13 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2014/teoria/planificacion-de-la-catedra.md) |
@@ -27,6 +34,8 @@ decisiones pendientes de la cola.
 | `VECTORES_1_.pptx` | `c83c77f60767cf5db065633ecca9259fb37ad7395588e0f167c32d285b1f0d77` | 374309 bytes, 23 diapositivas | [definición y módulo (presentación)](../../notes/2014/teoria/vectores-definicion-y-modulo-presentacion.md) |
 | `VECTORES_2_.pptx` | `bb30c1954c7a0dcf83f20fca00dbcbd76cfea69a11c4d69d857e43e00ae6faa9` | 254451 bytes, 18 diapositivas | [operaciones y producto escalar (presentación)](../../notes/2014/teoria/vectores-operaciones-y-producto-escalar-presentacion.md) |
 | `VECTORES_3_.pptx` | `7edc3040cdcd03f62224f869e01c2f0fa3c8b06b4f367774ed6d0834521b596c` | 289807 bytes, 21 diapositivas | [producto vectorial y mixto (presentación)](../../notes/2014/teoria/vectores-producto-vectorial-y-mixto-presentacion.md) |
+| `DETERMINANTES_1_.pptx` | `9b2ea54cd3b0a48834bb17418c6c7a562c212be088616018f38e217014cd8b41` | 79313 bytes, 6 diapositivas | [regla de Sarrus (presentación)](../../notes/2014/teoria/determinantes-regla-de-sarrus-presentacion.md) |
+| `DETERMINANTES_2_.pptx` | `30e29d8d335627653831b9efdad5620a287ac4b42e134b699824c352f42b22c3` | 168361 bytes, 23 diapositivas | [axiomas, adjunta e inversa (presentación)](../../notes/2014/teoria/determinantes-axiomas-adjunta-e-inversa-presentacion.md) |
 
 Autoría: ninguno de los dos documentos imprime un autor. La planificación nombra
 al director del área y al equipo docente (profesores y auxiliares, con sus
@@ -184,5 +193,67 @@ identificarla en el original. Además, los tres PPTX traen la misma textura de 1
 - Objetos ocultos: las diapositivas 15 a 18 de VECTORES_2 y 1 a 7 de VECTORES_3
   traen un objeto de ecuación diminuto con `B⃗` que no se ve en el render; no se
   transcribió.
+- La fidelidad de las ecuaciones se apoya en la decodificación MTEF y en una
+  lectura con visión sin revisión humana.
+
+## Presentaciones de la Unidad 3: Determinantes (DETERMINANTES_1 y 2)
+
+Dos presentaciones PPTX: `DETERMINANTES_1_.pptx` (determinantes de orden 1, 2 y
+3 y regla de Sarrus, 6 diapositivas) y `DETERMINANTES_2_.pptx` (definición
+axiomática, propiedades, menores, cofactores, desarrollo por una línea, matriz
+adjunta e inversa, 23 diapositivas). Ninguna imprime año ni autor; ver «Origen e
+inventario». Los metadatos traen nombres de usuario (de la plantilla y de la
+última modificación) que no se publican. No tienen notas del orador,
+diapositivas ocultas ni hipervínculos.
+
+### Herramientas
+
+- LibreOffice 26.8.0.0.alpha0 (perfil temporal aislado) para renderizar los dos
+  PPTX a PDF y Poppler 26.12.0 (`pdftoppm`) para obtener una imagen de cada
+  diapositiva. MarkItDown 0.1.10 para la primera extracción del texto y el XML
+  de cada diapositiva (`ppt/slides/slideN.xml`) como referencia del texto
+  exacto.
+- Ecuaciones: son 33 objetos OLE `Equation.3` (Equation Editor/MathType 3.x): 2
+  en DETERMINANTES_1 y 31 en DETERMINANTES_2. MarkItDown los omite y LibreOffice
+  no dibuja bien la sumatoria con límites. Se decodificaron (MTEF v3) con un
+  decodificador propio, un script temporal que no forma parte del repo, y la
+  nota se escribió contra esa decodificación y contra la lectura visual de cada
+  diapositiva. Esa lectura la hizo un modelo con visión; sin revisión humana.
+- Figuras: dos GIF de DETERMINANTES_1 (diapositivas 4 y 5, «positivo» y
+  «negativo»; 144 × 74 px, con color) convertidos a PNG sobre fondo blanco con
+  Pillow y publicados en
+  `resources/2014/determinantes-presentaciones/regla-de-sarrus/`. Son las
+  versiones en colores de las dos figuras de la página 2 del
+  [apunte](../../notes/2015/teoria/determinantes-apunte.md). DETERMINANTES_2 no
+  trae imágenes, salvo una textura de fondo de 5 × 5 px que no es contenido.
+
+### Comprobaciones
+
+- Revisadas una por una las 29 diapositivas renderizadas (6 + 23).
+- Los 33 objetos de ecuación se decodificaron por completo (el decodificador
+  consumió todos los bytes). Se compararon con las notas: en DETERMINANTES_1 las
+  5 líneas de ecuación coinciden; en DETERMINANTES_2 coinciden las 32 líneas
+  salvo las dos sumatorias con límites (objetos 15 y 16, filas y columnas del
+  desarrollo por una línea), que el programa no dibuja y se verificaron en el
+  render.
+- Comparación del texto de cada nota con el texto de los XML de las diapositivas
+  (bolsa de palabras, sin las ecuaciones ni las notas sobre el original): las
+  diferencias son solo de marcado (títulos de diapositiva agregados, numerales
+  de listas, subíndices escritos con `<sub>`, texto que forma parte del objeto
+  de ecuación y se transcribe dentro de la fórmula). No falta ninguna palabra
+  del original.
+- Se recalcularon los resultados numéricos de las presentaciones: el
+  determinante −34 de la diapositiva 6 de DETERMINANTES_1, la factorización de
+  la diapositiva 9 y el ejemplo de la matriz adjunta de DETERMINANTES_2.
+- Cada nota termina con «Notas sobre el original», que lista las erratas y
+  particularidades conservadas sin corregir (acentos sueltos en los axiomas,
+  numeración distinta de la del apunte, etc.).
+
+### Pérdidas y pendientes
+
+- Las actividades de las diapositivas 5, 8, 12 y 23 de DETERMINANTES_2 se
+  transcriben sin resolver.
+- Las dos figuras de Sarrus no tienen origen citado; se publican como parte de
+  la presentación (ver las decisiones pendientes de la cola).
 - La fidelidad de las ecuaciones se apoya en la decodificación MTEF y en una
   lectura con visión sin revisión humana.

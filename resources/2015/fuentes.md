@@ -31,6 +31,13 @@ del PDF (2015-03-22) y por la de última modificación de los PPTX (2015-04-14 y
 2015-04-17), que no son fechas impresas; ver las decisiones pendientes de la
 cola.
 
+Y reúne los dos originales del lote AGA-e que son el apunte de la Unidad 3
+(Determinantes): `Teoría Determinantes.pdf` y su copia en DOCX. Ninguno imprime
+año: se ubican en 2015 por la fecha de creación del PDF (2015-03-23), que consta
+en sus metadatos y no es una fecha impresa; ver las decisiones pendientes de la
+cola. Las dos presentaciones de la misma unidad están en 2014 (ver
+[fuentes 2014](../2014/fuentes.md)).
+
 | Original | SHA-256 | Extensión | Destino |
 | -- | -- | -- | -- |
 | `PLANIFICACIÓN ÁLGEBRA Y G.A..docx` | `73a235e9ada1e2650a595e4a1f47e321b51429810530192170c7fe09b1983c02` | 52267 bytes, 15 páginas según Word y LibreOffice | [planificación de la cátedra](../../notes/2015/teoria/planificacion-de-la-catedra.md) |
@@ -42,6 +49,8 @@ cola.
 | `U  2 MATRICES.pdf` | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | 721705 bytes, 11 páginas carta | [apunte de matrices](../../notes/2015/teoria/matrices-apunte.md) |
 | `Power point Matrices 1.pptx` | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | 235334 bytes, 29 diapositivas | [tipos y operaciones (presentación)](../../notes/2015/teoria/matrices-tipos-y-operaciones-presentacion.md) |
 | `Power point Matrices 2.pptx` | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | 154971 bytes, 26 diapositivas | [producto, partición y rango (presentación)](../../notes/2015/teoria/matrices-producto-particion-y-rango-presentacion.md) |
+| `Teoría Determinantes.pdf` | `6b79761910030a086ba60d2dc00caabf82fe02519d1ab8730ba2d359b45445b2` | 401627 bytes, 8 páginas carta | [determinantes (apunte)](../../notes/2015/teoria/determinantes-apunte.md) |
+| `Teoría Determinantes.docx` | `bbe6a394b189608dc16284fca2e00e1aac17ca85b51ceb2e41b82ccf3c48ce86` | 50796 bytes, 8 páginas según LibreOffice | [determinantes (apunte)](../../notes/2015/teoria/determinantes-apunte.md) (mismo texto, sin ecuaciones) |
 
 Autoría: ningún original de los cinco primeros imprime un autor; el apunte de
 vectores, en cambio, imprime «Prof. Carmen Graciela Del Valle» en el pie de cada
@@ -265,3 +274,57 @@ no son contenido.
   original» de cada nota.
 - La fidelidad de las fórmulas del apunte se apoya en una lectura con visión sin
   revisión humana.
+
+## Unidad 3: Determinantes (apunte)
+
+El apunte es un PDF de 8 páginas carta creado con Word 2007 el 2015-03-23, con
+el encabezado «ÁLGEBRA Y GEOMETRÍA ANALÍTICA» y el pie «Prof. Carmen Graciela
+Del Valle» en cada página; ese nombre se publica como consta (ver las decisiones
+pendientes de la cola). El campo de autor de los metadatos trae un nombre de
+usuario, que no se publica. El DOCX tiene el mismo texto, partido en un
+fragmento por carácter como las conversiones de PDF a Word, y no trae las
+ecuaciones.
+
+### Herramientas
+
+- Poppler 26.12.0: `pdftotext -layout` y `-raw` para el texto, `pdfimages` para
+  extraer las imágenes y `pdftoppm` para renderizar las 8 páginas.
+- PyMuPDF 1.28.2 (el motor de PyMuPDF4LLM) para ampliar recortes de las
+  fórmulas. Las fórmulas son texto en Cambria Math, que no se puede extraer (el
+  texto sale como espacios), así que se transcribieron desde el render de cada
+  página y desde recortes ampliados; esa lectura la hizo un modelo con visión,
+  sin revisión humana.
+- LibreOffice 26.8.0.0.alpha0 (perfil temporal aislado) para renderizar el DOCX
+  y compararlo con el PDF.
+- Figuras publicadas: las dos de la regla de Sarrus de la página 2 (144 × 74 px,
+  términos que se suman y que se restan) en
+  `resources/2015/determinantes-apunte/`, extraídas con `pdfimages -png`.
+
+### Comprobaciones
+
+- Revisadas las 8 páginas renderizadas (110 dpi) y los recortes ampliados de los
+  axiomas, donde las marcas sobre A<sub>j</sub> son acentos graves y el axioma 2
+  usa α.
+- La prosa se comparó palabra por palabra con `pdftotext -raw`: solo faltan los
+  símbolos de las fórmulas y se escapan los paréntesis de las marcas de lista
+  para que no formen una lista; no falta ninguna palabra del original.
+- DOCX contra PDF: el texto de ambos es idéntico (6365 caracteres cada uno sin
+  espacios, cero diferencias). El DOCX no tiene ecuaciones y sus 3 imágenes (dos
+  diagramas de Sarrus de 144 × 74 px y el ejemplo de 557 × 120 px) son las del
+  PDF recomprimidas.
+- El ejemplo numérico de la regla de Sarrus de la página 2 es una imagen en el
+  original; se transcribe como fórmula y se verificó el cálculo (1·1·5 +
+  2·(−1)·2 + 3·1·0 − 3·1·2 − 2·1·5 − 1·0·(−1) = −15). La imagen no se publica.
+- Las cuentas del ejemplo de la matriz adjunta y de la inversa (menores,
+  cofactores, determinante −22 de la actividad 4) se comprobaron a mano.
+- Cada nota termina con «Notas sobre el original», con las particularidades
+  conservadas sin corregir.
+
+### Pérdidas y pendientes
+
+- La fidelidad de las fórmulas se apoya en una lectura con visión sin revisión
+  humana.
+- Las actividades del original se transcriben sin resolver; las respuestas que
+  el apunte da en el texto se conservan.
+- Las erratas de tipeo del original (títulos sin tilde, el «An» sin subíndice,
+  la numeración de actividades) se conservan y se listan en la nota.
