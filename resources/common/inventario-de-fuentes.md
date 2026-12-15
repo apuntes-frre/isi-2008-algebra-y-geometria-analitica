@@ -45,10 +45,10 @@ Word.
 | `Power point Matrices 1.pptx` | 235334 | `ca772c8b4fe3402e7bad7ac262fc8195c2c8cb8b3d768214f6381b9a670e94cf` | PPTX, 29 diapositivas | AGA-d | transcrito: [tipos y operaciones](../../notes/2015/teoria/matrices-tipos-y-operaciones-presentacion.md) |
 | `Power point Matrices 2.pptx` | 154971 | `c18bc573539c0a384564bce365aad829bd7046fee1684f8deb2dace5d67411c3` | PPTX, 26 diapositivas | AGA-d | transcrito: [producto, partición y rango](../../notes/2015/teoria/matrices-producto-particion-y-rango-presentacion.md) |
 | `U  2 MATRICES.pdf` | 721705 | `e1670deded22b92da4c5a3253ffa05d28fb52d803b75e798df04cb8f6609e5c7` | PDF, 11 pp. | AGA-d | transcrito: [matrices (apunte)](../../notes/2015/teoria/matrices-apunte.md) |
-| `DETERMINANTES_1_.pptx` | 79313 | `9b2ea54cd3b0a48834bb17418c6c7a562c212be088616018f38e217014cd8b41` | PPTX, 6 diapositivas | AGA-e | pendiente |
-| `DETERMINANTES_2_.pptx` | 168361 | `30e29d8d335627653831b9efdad5620a287ac4b42e134b699824c352f42b22c3` | PPTX, 23 diapositivas | AGA-e | pendiente |
-| `Teoría Determinantes.docx` | 50796 | `bbe6a394b189608dc16284fca2e00e1aac17ca85b51ceb2e41b82ccf3c48ce86` | DOCX, 8 pp. según LibreOffice (sin dato de Word) | AGA-e | pendiente |
-| `Teoría Determinantes.pdf` | 401627 | `6b79761910030a086ba60d2dc00caabf82fe02519d1ab8730ba2d359b45445b2` | PDF, 8 pp. | AGA-e | pendiente |
+| `DETERMINANTES_1_.pptx` | 79313 | `9b2ea54cd3b0a48834bb17418c6c7a562c212be088616018f38e217014cd8b41` | PPTX, 6 diapositivas | AGA-e | transcrito: [regla de Sarrus](../../notes/2014/teoria/determinantes-regla-de-sarrus-presentacion.md) |
+| `DETERMINANTES_2_.pptx` | 168361 | `30e29d8d335627653831b9efdad5620a287ac4b42e134b699824c352f42b22c3` | PPTX, 23 diapositivas | AGA-e | transcrito: [axiomas, adjunta e inversa](../../notes/2014/teoria/determinantes-axiomas-adjunta-e-inversa-presentacion.md) |
+| `Teoría Determinantes.docx` | 50796 | `bbe6a394b189608dc16284fca2e00e1aac17ca85b51ceb2e41b82ccf3c48ce86` | DOCX, 8 pp. según LibreOffice (sin dato de Word) | AGA-e | transcrito: mismo texto que el PDF y sin ecuaciones; ver [determinantes (apunte)](../../notes/2015/teoria/determinantes-apunte.md) |
+| `Teoría Determinantes.pdf` | 401627 | `6b79761910030a086ba60d2dc00caabf82fe02519d1ab8730ba2d359b45445b2` | PDF, 8 pp. | AGA-e | transcrito: [determinantes (apunte)](../../notes/2015/teoria/determinantes-apunte.md) |
 | `Aproximación por Mínimos Cuadrados.pptx` | 236514 | `e4e35c41d63babe50d0fd08054bc29ee9594fb93bcd0626414e077d9bf29ea01` | PPTX, 25 diapositivas | AGA-f | pendiente |
 | `Sist._de_Ec.L._1_.pptx` | 456602 | `bc06cb94f57ce6a8dd70f90af4f91a2f9d1def411f3da825f1051a6bf7cc17b1` | PPTX, 20 diapositivas | AGA-f | pendiente |
 | `Sistemas de Ec. Lineales parte 2.pptx` | 226487 | `87337ca571ec2a3ca31997d074bcfe0d7c05fd26a40e3bf77a1bcc9edae1816c` | PPTX, 16 diapositivas | AGA-f | pendiente |
